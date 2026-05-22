@@ -1,0 +1,2897 @@
+nohup: ignoring input
+Seed set to: 86
+Pre-processing 200 images (2 per class)...
+Performing warm-up run to mitigate initial overhead...
+Model weights loaded successfully.
+Starting warmup run 1...
+[Finished warmup run 1 in 13.8398 seconds.]
+Starting warmup run 2...
+[Finished warmup run 2 in 13.6926 seconds.]
+Starting warmup run 3...
+[Finished warmup run 3 in 13.7485 seconds.]
+Starting warmup run 4...
+[Finished warmup run 4 in 13.7827 seconds.]
+Warm-up completed. Starting benchmarks...
+
+Found 180 models in /home/andrek/todor/rbp/models/cifar100/run/.
+
+Processing: efficientnet_b0_distilled_from_resnet101_T2_A0.25_S55_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260520T145730Z] Finished benchmarking in 99.7160 seconds.
+Result: 69.00% accuracy, 498.58ms per image.
+Starting inference round 1...
+[20260520T145909Z] Finished inference round 1 in 98.5539 seconds.
+Result: 492.77ms per image.
+Starting inference round 2...
+[20260520T150048Z] Finished inference round 2 in 98.6181 seconds.
+Result: 493.09ms per image.
+Starting inference round 3...
+[20260520T150226Z] Finished inference round 3 in 98.7397 seconds.
+Result: 493.70ms per image.
+Successfully benchmarked efficientnet_b0_distilled_from_resnet101_T2_A0.25_S55_cifar100.pt
+
+Processing: efficientnet_b0_distilled_from_resnet101_T2_A0.25_S67_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260520T150407Z] Finished benchmarking in 98.6471 seconds.
+Result: 63.00% accuracy, 493.24ms per image.
+Starting inference round 1...
+[20260520T150545Z] Finished inference round 1 in 98.7150 seconds.
+Result: 493.58ms per image.
+Starting inference round 2...
+[20260520T150724Z] Finished inference round 2 in 99.1128 seconds.
+Result: 495.56ms per image.
+Starting inference round 3...
+[20260520T150902Z] Finished inference round 3 in 97.9198 seconds.
+Result: 489.60ms per image.
+Successfully benchmarked efficientnet_b0_distilled_from_resnet101_T2_A0.25_S67_cifar100.pt
+
+Processing: efficientnet_b0_distilled_from_resnet101_T2_A0.25_S94_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260520T151044Z] Finished benchmarking in 99.9125 seconds.
+Result: 63.00% accuracy, 499.56ms per image.
+Starting inference round 1...
+[20260520T151223Z] Finished inference round 1 in 99.4797 seconds.
+Result: 497.40ms per image.
+Starting inference round 2...
+[20260520T151403Z] Finished inference round 2 in 99.6793 seconds.
+Result: 498.40ms per image.
+Starting inference round 3...
+[20260520T151543Z] Finished inference round 3 in 99.8958 seconds.
+Result: 499.48ms per image.
+Successfully benchmarked efficientnet_b0_distilled_from_resnet101_T2_A0.25_S94_cifar100.pt
+
+Processing: efficientnet_b0_distilled_from_resnet101_T2_A0.5_S55_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260520T151724Z] Finished benchmarking in 99.9535 seconds.
+Result: 73.00% accuracy, 499.77ms per image.
+Starting inference round 1...
+[20260520T151903Z] Finished inference round 1 in 98.9228 seconds.
+Result: 494.61ms per image.
+Starting inference round 2...
+[20260520T152043Z] Finished inference round 2 in 99.2158 seconds.
+Result: 496.08ms per image.
+Starting inference round 3...
+[20260520T152221Z] Finished inference round 3 in 98.1826 seconds.
+Result: 490.91ms per image.
+Successfully benchmarked efficientnet_b0_distilled_from_resnet101_T2_A0.5_S55_cifar100.pt
+
+Processing: efficientnet_b0_distilled_from_resnet101_T2_A0.5_S67_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260520T152402Z] Finished benchmarking in 99.8994 seconds.
+Result: 65.50% accuracy, 499.50ms per image.
+Starting inference round 1...
+[20260520T152542Z] Finished inference round 1 in 99.6760 seconds.
+Result: 498.38ms per image.
+Starting inference round 2...
+[20260520T152720Z] Finished inference round 2 in 97.7624 seconds.
+Result: 488.81ms per image.
+Starting inference round 3...
+[20260520T152858Z] Finished inference round 3 in 98.3326 seconds.
+Result: 491.66ms per image.
+Successfully benchmarked efficientnet_b0_distilled_from_resnet101_T2_A0.5_S67_cifar100.pt
+
+Processing: efficientnet_b0_distilled_from_resnet101_T2_A0.5_S94_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260520T153038Z] Finished benchmarking in 98.1754 seconds.
+Result: 69.50% accuracy, 490.88ms per image.
+Starting inference round 1...
+[20260520T153216Z] Finished inference round 1 in 97.8282 seconds.
+Result: 489.14ms per image.
+Starting inference round 2...
+[20260520T153353Z] Finished inference round 2 in 97.7403 seconds.
+Result: 488.70ms per image.
+Starting inference round 3...
+[20260520T153532Z] Finished inference round 3 in 99.1192 seconds.
+Result: 495.60ms per image.
+Successfully benchmarked efficientnet_b0_distilled_from_resnet101_T2_A0.5_S94_cifar100.pt
+
+Processing: efficientnet_b0_distilled_from_resnet101_T2_A0.75_S55_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260520T153713Z] Finished benchmarking in 98.7829 seconds.
+Result: 67.50% accuracy, 493.91ms per image.
+Starting inference round 1...
+[20260520T153852Z] Finished inference round 1 in 99.3120 seconds.
+Result: 496.56ms per image.
+Starting inference round 2...
+[20260520T154031Z] Finished inference round 2 in 99.2960 seconds.
+Result: 496.48ms per image.
+Starting inference round 3...
+[20260520T154211Z] Finished inference round 3 in 99.1757 seconds.
+Result: 495.88ms per image.
+Successfully benchmarked efficientnet_b0_distilled_from_resnet101_T2_A0.75_S55_cifar100.pt
+
+Processing: efficientnet_b0_distilled_from_resnet101_T2_A0.75_S67_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260520T154351Z] Finished benchmarking in 99.0744 seconds.
+Result: 69.50% accuracy, 495.37ms per image.
+Starting inference round 1...
+[20260520T154531Z] Finished inference round 1 in 99.6863 seconds.
+Result: 498.43ms per image.
+Starting inference round 2...
+[20260520T154709Z] Finished inference round 2 in 98.6115 seconds.
+Result: 493.06ms per image.
+Starting inference round 3...
+[20260520T154849Z] Finished inference round 3 in 99.5233 seconds.
+Result: 497.62ms per image.
+Successfully benchmarked efficientnet_b0_distilled_from_resnet101_T2_A0.75_S67_cifar100.pt
+
+Processing: efficientnet_b0_distilled_from_resnet101_T2_A0.75_S94_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260520T155029Z] Finished benchmarking in 98.4124 seconds.
+Result: 65.50% accuracy, 492.06ms per image.
+Starting inference round 1...
+[20260520T155208Z] Finished inference round 1 in 99.0975 seconds.
+Result: 495.49ms per image.
+Starting inference round 2...
+[20260520T155347Z] Finished inference round 2 in 99.4150 seconds.
+Result: 497.08ms per image.
+Starting inference round 3...
+[20260520T155527Z] Finished inference round 3 in 100.0389 seconds.
+Result: 500.19ms per image.
+Successfully benchmarked efficientnet_b0_distilled_from_resnet101_T2_A0.75_S94_cifar100.pt
+
+Processing: efficientnet_b0_distilled_from_resnet101_T3_A0.25_S55_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260520T155708Z] Finished benchmarking in 99.1211 seconds.
+Result: 65.50% accuracy, 495.61ms per image.
+Starting inference round 1...
+[20260520T155846Z] Finished inference round 1 in 98.8080 seconds.
+Result: 494.04ms per image.
+Starting inference round 2...
+[20260520T160026Z] Finished inference round 2 in 99.0818 seconds.
+Result: 495.41ms per image.
+Starting inference round 3...
+[20260520T160204Z] Finished inference round 3 in 98.7276 seconds.
+Result: 493.64ms per image.
+Successfully benchmarked efficientnet_b0_distilled_from_resnet101_T3_A0.25_S55_cifar100.pt
+
+Processing: efficientnet_b0_distilled_from_resnet101_T3_A0.25_S67_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260520T160346Z] Finished benchmarking in 100.0304 seconds.
+Result: 68.00% accuracy, 500.15ms per image.
+Starting inference round 1...
+[20260520T160525Z] Finished inference round 1 in 99.2392 seconds.
+Result: 496.20ms per image.
+Starting inference round 2...
+[20260520T160704Z] Finished inference round 2 in 98.7358 seconds.
+Result: 493.68ms per image.
+Starting inference round 3...
+[20260520T160843Z] Finished inference round 3 in 99.1969 seconds.
+Result: 495.98ms per image.
+Successfully benchmarked efficientnet_b0_distilled_from_resnet101_T3_A0.25_S67_cifar100.pt
+
+Processing: efficientnet_b0_distilled_from_resnet101_T3_A0.25_S94_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260520T161023Z] Finished benchmarking in 98.4090 seconds.
+Result: 70.50% accuracy, 492.05ms per image.
+Starting inference round 1...
+[20260520T161202Z] Finished inference round 1 in 98.8026 seconds.
+Result: 494.01ms per image.
+Starting inference round 2...
+[20260520T161340Z] Finished inference round 2 in 98.5140 seconds.
+Result: 492.57ms per image.
+Starting inference round 3...
+[20260520T161519Z] Finished inference round 3 in 98.6158 seconds.
+Result: 493.08ms per image.
+Successfully benchmarked efficientnet_b0_distilled_from_resnet101_T3_A0.25_S94_cifar100.pt
+
+Processing: efficientnet_b0_distilled_from_resnet101_T3_A0.5_S55_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260520T161659Z] Finished benchmarking in 99.2085 seconds.
+Result: 69.50% accuracy, 496.04ms per image.
+Starting inference round 1...
+[20260520T161838Z] Finished inference round 1 in 98.9064 seconds.
+Result: 494.53ms per image.
+Starting inference round 2...
+[20260520T162018Z] Finished inference round 2 in 99.2695 seconds.
+Result: 496.35ms per image.
+Starting inference round 3...
+[20260520T162157Z] Finished inference round 3 in 99.1467 seconds.
+Result: 495.73ms per image.
+Successfully benchmarked efficientnet_b0_distilled_from_resnet101_T3_A0.5_S55_cifar100.pt
+
+Processing: efficientnet_b0_distilled_from_resnet101_T3_A0.5_S67_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260520T162337Z] Finished benchmarking in 99.0266 seconds.
+Result: 69.50% accuracy, 495.13ms per image.
+Starting inference round 1...
+[20260520T162517Z] Finished inference round 1 in 99.6542 seconds.
+Result: 498.27ms per image.
+Starting inference round 2...
+[20260520T162656Z] Finished inference round 2 in 98.7231 seconds.
+Result: 493.62ms per image.
+Starting inference round 3...
+[20260520T162835Z] Finished inference round 3 in 99.2693 seconds.
+Result: 496.35ms per image.
+Successfully benchmarked efficientnet_b0_distilled_from_resnet101_T3_A0.5_S67_cifar100.pt
+
+Processing: efficientnet_b0_distilled_from_resnet101_T3_A0.5_S94_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260520T163016Z] Finished benchmarking in 99.3627 seconds.
+Result: 68.50% accuracy, 496.81ms per image.
+Starting inference round 1...
+[20260520T163153Z] Finished inference round 1 in 97.2694 seconds.
+Result: 486.35ms per image.
+Starting inference round 2...
+[20260520T163332Z] Finished inference round 2 in 98.6322 seconds.
+Result: 493.16ms per image.
+Starting inference round 3...
+[20260520T163510Z] Finished inference round 3 in 98.3123 seconds.
+Result: 491.56ms per image.
+Successfully benchmarked efficientnet_b0_distilled_from_resnet101_T3_A0.5_S94_cifar100.pt
+
+Processing: efficientnet_b0_distilled_from_resnet101_T3_A0.75_S55_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260520T163651Z] Finished benchmarking in 98.7855 seconds.
+Result: 68.00% accuracy, 493.93ms per image.
+Starting inference round 1...
+[20260520T163829Z] Finished inference round 1 in 98.2335 seconds.
+Result: 491.17ms per image.
+Starting inference round 2...
+[20260520T164008Z] Finished inference round 2 in 98.6224 seconds.
+Result: 493.11ms per image.
+Starting inference round 3...
+[20260520T164146Z] Finished inference round 3 in 98.0111 seconds.
+Result: 490.06ms per image.
+Successfully benchmarked efficientnet_b0_distilled_from_resnet101_T3_A0.75_S55_cifar100.pt
+
+Processing: efficientnet_b0_distilled_from_resnet101_T3_A0.75_S67_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260520T164325Z] Finished benchmarking in 98.2915 seconds.
+Result: 70.50% accuracy, 491.46ms per image.
+Starting inference round 1...
+[20260520T164503Z] Finished inference round 1 in 98.0971 seconds.
+Result: 490.49ms per image.
+Starting inference round 2...
+[20260520T164641Z] Finished inference round 2 in 97.1638 seconds.
+Result: 485.82ms per image.
+Starting inference round 3...
+[20260520T164817Z] Finished inference round 3 in 96.3502 seconds.
+Result: 481.75ms per image.
+Successfully benchmarked efficientnet_b0_distilled_from_resnet101_T3_A0.75_S67_cifar100.pt
+
+Processing: efficientnet_b0_distilled_from_resnet101_T3_A0.75_S94_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260520T164956Z] Finished benchmarking in 97.9266 seconds.
+Result: 72.00% accuracy, 489.63ms per image.
+Starting inference round 1...
+[20260520T165135Z] Finished inference round 1 in 98.5366 seconds.
+Result: 492.68ms per image.
+Starting inference round 2...
+[20260520T165312Z] Finished inference round 2 in 97.4183 seconds.
+Result: 487.09ms per image.
+Starting inference round 3...
+[20260520T165449Z] Finished inference round 3 in 97.0291 seconds.
+Result: 485.15ms per image.
+Successfully benchmarked efficientnet_b0_distilled_from_resnet101_T3_A0.75_S94_cifar100.pt
+
+Processing: efficientnet_b0_distilled_from_vitb16_T2_A0.25_S55_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260520T165629Z] Finished benchmarking in 98.3656 seconds.
+Result: 68.50% accuracy, 491.83ms per image.
+Starting inference round 1...
+[20260520T165806Z] Finished inference round 1 in 97.1038 seconds.
+Result: 485.52ms per image.
+Starting inference round 2...
+[20260520T165943Z] Finished inference round 2 in 97.3488 seconds.
+Result: 486.74ms per image.
+Starting inference round 3...
+[20260520T170120Z] Finished inference round 3 in 97.1693 seconds.
+Result: 485.85ms per image.
+Successfully benchmarked efficientnet_b0_distilled_from_vitb16_T2_A0.25_S55_cifar100.pt
+
+Processing: efficientnet_b0_distilled_from_vitb16_T2_A0.25_S67_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260520T170259Z] Finished benchmarking in 97.4721 seconds.
+Result: 66.00% accuracy, 487.36ms per image.
+Starting inference round 1...
+[20260520T170436Z] Finished inference round 1 in 96.7970 seconds.
+Result: 483.99ms per image.
+Starting inference round 2...
+[20260520T170613Z] Finished inference round 2 in 97.0269 seconds.
+Result: 485.13ms per image.
+Starting inference round 3...
+[20260520T170750Z] Finished inference round 3 in 97.2554 seconds.
+Result: 486.28ms per image.
+Successfully benchmarked efficientnet_b0_distilled_from_vitb16_T2_A0.25_S67_cifar100.pt
+
+Processing: efficientnet_b0_distilled_from_vitb16_T2_A0.25_S94_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260520T170930Z] Finished benchmarking in 98.5960 seconds.
+Result: 70.50% accuracy, 492.98ms per image.
+Starting inference round 1...
+[20260520T171107Z] Finished inference round 1 in 97.3258 seconds.
+Result: 486.63ms per image.
+Starting inference round 2...
+[20260520T171244Z] Finished inference round 2 in 97.0028 seconds.
+Result: 485.01ms per image.
+Starting inference round 3...
+[20260520T171423Z] Finished inference round 3 in 98.4914 seconds.
+Result: 492.46ms per image.
+Successfully benchmarked efficientnet_b0_distilled_from_vitb16_T2_A0.25_S94_cifar100.pt
+
+Processing: efficientnet_b0_distilled_from_vitb16_T2_A0.5_S55_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260520T171601Z] Finished benchmarking in 97.2647 seconds.
+Result: 72.50% accuracy, 486.32ms per image.
+Starting inference round 1...
+[20260520T171739Z] Finished inference round 1 in 97.7213 seconds.
+Result: 488.61ms per image.
+Starting inference round 2...
+[20260520T171917Z] Finished inference round 2 in 97.8407 seconds.
+Result: 489.20ms per image.
+Starting inference round 3...
+[20260520T172055Z] Finished inference round 3 in 98.5595 seconds.
+Result: 492.80ms per image.
+Successfully benchmarked efficientnet_b0_distilled_from_vitb16_T2_A0.5_S55_cifar100.pt
+
+Processing: efficientnet_b0_distilled_from_vitb16_T2_A0.5_S67_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260520T172235Z] Finished benchmarking in 98.3708 seconds.
+Result: 71.50% accuracy, 491.85ms per image.
+Starting inference round 1...
+[20260520T172414Z] Finished inference round 1 in 98.3548 seconds.
+Result: 491.77ms per image.
+Starting inference round 2...
+[20260520T172551Z] Finished inference round 2 in 97.3509 seconds.
+Result: 486.75ms per image.
+Starting inference round 3...
+[20260520T172729Z] Finished inference round 3 in 97.6364 seconds.
+Result: 488.18ms per image.
+Successfully benchmarked efficientnet_b0_distilled_from_vitb16_T2_A0.5_S67_cifar100.pt
+
+Processing: efficientnet_b0_distilled_from_vitb16_T2_A0.5_S94_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260520T172908Z] Finished benchmarking in 98.2254 seconds.
+Result: 73.00% accuracy, 491.13ms per image.
+Starting inference round 1...
+[20260520T173046Z] Finished inference round 1 in 98.6601 seconds.
+Result: 493.30ms per image.
+Starting inference round 2...
+[20260520T173224Z] Finished inference round 2 in 97.1123 seconds.
+Result: 485.56ms per image.
+Starting inference round 3...
+[20260520T173402Z] Finished inference round 3 in 98.6150 seconds.
+Result: 493.08ms per image.
+Successfully benchmarked efficientnet_b0_distilled_from_vitb16_T2_A0.5_S94_cifar100.pt
+
+Processing: efficientnet_b0_distilled_from_vitb16_T2_A0.75_S55_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260520T173542Z] Finished benchmarking in 99.0507 seconds.
+Result: 69.50% accuracy, 495.25ms per image.
+Starting inference round 1...
+[20260520T173721Z] Finished inference round 1 in 98.4622 seconds.
+Result: 492.31ms per image.
+Starting inference round 2...
+[20260520T173859Z] Finished inference round 2 in 98.0879 seconds.
+Result: 490.44ms per image.
+Starting inference round 3...
+[20260520T174038Z] Finished inference round 3 in 98.8920 seconds.
+Result: 494.46ms per image.
+Successfully benchmarked efficientnet_b0_distilled_from_vitb16_T2_A0.75_S55_cifar100.pt
+
+Processing: efficientnet_b0_distilled_from_vitb16_T2_A0.75_S67_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260520T174218Z] Finished benchmarking in 98.7918 seconds.
+Result: 71.50% accuracy, 493.96ms per image.
+Starting inference round 1...
+[20260520T174356Z] Finished inference round 1 in 97.5633 seconds.
+Result: 487.82ms per image.
+Starting inference round 2...
+[20260520T174534Z] Finished inference round 2 in 98.4301 seconds.
+Result: 492.15ms per image.
+Starting inference round 3...
+[20260520T174713Z] Finished inference round 3 in 98.8180 seconds.
+Result: 494.09ms per image.
+Successfully benchmarked efficientnet_b0_distilled_from_vitb16_T2_A0.75_S67_cifar100.pt
+
+Processing: efficientnet_b0_distilled_from_vitb16_T2_A0.75_S94_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260520T174852Z] Finished benchmarking in 98.2544 seconds.
+Result: 70.00% accuracy, 491.27ms per image.
+Starting inference round 1...
+[20260520T175030Z] Finished inference round 1 in 97.8842 seconds.
+Result: 489.42ms per image.
+Starting inference round 2...
+[20260520T175208Z] Finished inference round 2 in 97.4735 seconds.
+Result: 487.37ms per image.
+Starting inference round 3...
+[20260520T175345Z] Finished inference round 3 in 96.8316 seconds.
+Result: 484.16ms per image.
+Successfully benchmarked efficientnet_b0_distilled_from_vitb16_T2_A0.75_S94_cifar100.pt
+
+Processing: efficientnet_b0_distilled_from_vitb16_T3_A0.25_S55_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260520T175523Z] Finished benchmarking in 96.8544 seconds.
+Result: 67.50% accuracy, 484.27ms per image.
+Starting inference round 1...
+[20260520T175700Z] Finished inference round 1 in 97.1714 seconds.
+Result: 485.86ms per image.
+Starting inference round 2...
+[20260520T175838Z] Finished inference round 2 in 97.4710 seconds.
+Result: 487.36ms per image.
+Starting inference round 3...
+[20260520T180015Z] Finished inference round 3 in 97.2682 seconds.
+Result: 486.34ms per image.
+Successfully benchmarked efficientnet_b0_distilled_from_vitb16_T3_A0.25_S55_cifar100.pt
+
+Processing: efficientnet_b0_distilled_from_vitb16_T3_A0.25_S67_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260520T180154Z] Finished benchmarking in 97.2608 seconds.
+Result: 68.00% accuracy, 486.30ms per image.
+Starting inference round 1...
+[20260520T180332Z] Finished inference round 1 in 98.0271 seconds.
+Result: 490.14ms per image.
+Starting inference round 2...
+[20260520T180509Z] Finished inference round 2 in 96.7182 seconds.
+Result: 483.59ms per image.
+Starting inference round 3...
+[20260520T180647Z] Finished inference round 3 in 97.7804 seconds.
+Result: 488.90ms per image.
+Successfully benchmarked efficientnet_b0_distilled_from_vitb16_T3_A0.25_S67_cifar100.pt
+
+Processing: efficientnet_b0_distilled_from_vitb16_T3_A0.25_S94_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260520T180826Z] Finished benchmarking in 97.8023 seconds.
+Result: 69.50% accuracy, 489.01ms per image.
+Starting inference round 1...
+[20260520T181003Z] Finished inference round 1 in 96.5814 seconds.
+Result: 482.91ms per image.
+Starting inference round 2...
+[20260520T181140Z] Finished inference round 2 in 96.7560 seconds.
+Result: 483.78ms per image.
+Starting inference round 3...
+[20260520T181316Z] Finished inference round 3 in 96.6526 seconds.
+Result: 483.26ms per image.
+Successfully benchmarked efficientnet_b0_distilled_from_vitb16_T3_A0.25_S94_cifar100.pt
+
+Processing: efficientnet_b0_distilled_from_vitb16_T3_A0.5_S55_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260520T181455Z] Finished benchmarking in 97.7993 seconds.
+Result: 71.50% accuracy, 489.00ms per image.
+Starting inference round 1...
+[20260520T181632Z] Finished inference round 1 in 97.2263 seconds.
+Result: 486.13ms per image.
+Starting inference round 2...
+[20260520T181810Z] Finished inference round 2 in 97.1324 seconds.
+Result: 485.66ms per image.
+Starting inference round 3...
+[20260520T181947Z] Finished inference round 3 in 97.7783 seconds.
+Result: 488.89ms per image.
+Successfully benchmarked efficientnet_b0_distilled_from_vitb16_T3_A0.5_S55_cifar100.pt
+
+Processing: efficientnet_b0_distilled_from_vitb16_T3_A0.5_S67_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260520T182127Z] Finished benchmarking in 98.1311 seconds.
+Result: 70.00% accuracy, 490.66ms per image.
+Starting inference round 1...
+[20260520T182303Z] Finished inference round 1 in 95.8615 seconds.
+Result: 479.31ms per image.
+Starting inference round 2...
+[20260520T182440Z] Finished inference round 2 in 97.3121 seconds.
+Result: 486.56ms per image.
+Starting inference round 3...
+[20260520T182618Z] Finished inference round 3 in 97.4422 seconds.
+Result: 487.21ms per image.
+Successfully benchmarked efficientnet_b0_distilled_from_vitb16_T3_A0.5_S67_cifar100.pt
+
+Processing: efficientnet_b0_distilled_from_vitb16_T3_A0.5_S94_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260520T182757Z] Finished benchmarking in 97.8411 seconds.
+Result: 68.00% accuracy, 489.21ms per image.
+Starting inference round 1...
+[20260520T182935Z] Finished inference round 1 in 98.1665 seconds.
+Result: 490.83ms per image.
+Starting inference round 2...
+[20260520T183113Z] Finished inference round 2 in 97.5031 seconds.
+Result: 487.52ms per image.
+Starting inference round 3...
+[20260520T183251Z] Finished inference round 3 in 98.6417 seconds.
+Result: 493.21ms per image.
+Successfully benchmarked efficientnet_b0_distilled_from_vitb16_T3_A0.5_S94_cifar100.pt
+
+Processing: efficientnet_b0_distilled_from_vitb16_T3_A0.75_S55_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260520T183430Z] Finished benchmarking in 97.3613 seconds.
+Result: 69.00% accuracy, 486.81ms per image.
+Starting inference round 1...
+[20260520T183607Z] Finished inference round 1 in 97.5337 seconds.
+Result: 487.67ms per image.
+Starting inference round 2...
+[20260520T183745Z] Finished inference round 2 in 98.0365 seconds.
+Result: 490.18ms per image.
+Starting inference round 3...
+[20260520T183924Z] Finished inference round 3 in 98.3378 seconds.
+Result: 491.69ms per image.
+Successfully benchmarked efficientnet_b0_distilled_from_vitb16_T3_A0.75_S55_cifar100.pt
+
+Processing: efficientnet_b0_distilled_from_vitb16_T3_A0.75_S67_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260520T184104Z] Finished benchmarking in 98.4868 seconds.
+Result: 71.50% accuracy, 492.43ms per image.
+Starting inference round 1...
+[20260520T184241Z] Finished inference round 1 in 97.4778 seconds.
+Result: 487.39ms per image.
+Starting inference round 2...
+[20260520T184419Z] Finished inference round 2 in 97.2816 seconds.
+Result: 486.41ms per image.
+Starting inference round 3...
+[20260520T184556Z] Finished inference round 3 in 97.5170 seconds.
+Result: 487.58ms per image.
+Successfully benchmarked efficientnet_b0_distilled_from_vitb16_T3_A0.75_S67_cifar100.pt
+
+Processing: efficientnet_b0_distilled_from_vitb16_T3_A0.75_S94_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260520T184735Z] Finished benchmarking in 97.3775 seconds.
+Result: 70.50% accuracy, 486.89ms per image.
+Starting inference round 1...
+[20260520T184912Z] Finished inference round 1 in 96.5524 seconds.
+Result: 482.76ms per image.
+Starting inference round 2...
+[20260520T185049Z] Finished inference round 2 in 97.7297 seconds.
+Result: 488.65ms per image.
+Starting inference round 3...
+[20260520T185227Z] Finished inference round 3 in 97.5350 seconds.
+Result: 487.68ms per image.
+Successfully benchmarked efficientnet_b0_distilled_from_vitb16_T3_A0.75_S94_cifar100.pt
+
+Processing: efficientnet_b3_distilled_from_resnet101_T2_A0.25_S55_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260520T185551Z] Finished benchmarking in 201.4275 seconds.
+Result: 66.50% accuracy, 1007.14ms per image.
+Starting inference round 1...
+[20260520T185911Z] Finished inference round 1 in 200.3578 seconds.
+Result: 1001.79ms per image.
+Starting inference round 2...
+[20260520T190231Z] Finished inference round 2 in 199.4867 seconds.
+Result: 997.43ms per image.
+Starting inference round 3...
+[20260520T190551Z] Finished inference round 3 in 200.2820 seconds.
+Result: 1001.41ms per image.
+Successfully benchmarked efficientnet_b3_distilled_from_resnet101_T2_A0.25_S55_cifar100.pt
+
+Processing: efficientnet_b3_distilled_from_resnet101_T2_A0.25_S67_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260520T190917Z] Finished benchmarking in 202.8807 seconds.
+Result: 66.50% accuracy, 1014.40ms per image.
+Starting inference round 1...
+[20260520T191238Z] Finished inference round 1 in 201.3679 seconds.
+Result: 1006.84ms per image.
+Starting inference round 2...
+[20260520T191600Z] Finished inference round 2 in 201.5006 seconds.
+Result: 1007.50ms per image.
+Starting inference round 3...
+[20260520T191921Z] Finished inference round 3 in 201.9050 seconds.
+Result: 1009.53ms per image.
+Successfully benchmarked efficientnet_b3_distilled_from_resnet101_T2_A0.25_S67_cifar100.pt
+
+Processing: efficientnet_b3_distilled_from_resnet101_T2_A0.25_S94_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260520T192247Z] Finished benchmarking in 202.2734 seconds.
+Result: 69.00% accuracy, 1011.37ms per image.
+Starting inference round 1...
+[20260520T192613Z] Finished inference round 1 in 206.1648 seconds.
+Result: 1030.82ms per image.
+Starting inference round 2...
+[20260520T192934Z] Finished inference round 2 in 201.0977 seconds.
+Result: 1005.49ms per image.
+Starting inference round 3...
+[20260520T193255Z] Finished inference round 3 in 200.5154 seconds.
+Result: 1002.58ms per image.
+Successfully benchmarked efficientnet_b3_distilled_from_resnet101_T2_A0.25_S94_cifar100.pt
+
+Processing: efficientnet_b3_distilled_from_resnet101_T2_A0.5_S55_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260520T193621Z] Finished benchmarking in 202.7848 seconds.
+Result: 70.00% accuracy, 1013.92ms per image.
+Starting inference round 1...
+[20260520T193948Z] Finished inference round 1 in 207.2686 seconds.
+Result: 1036.34ms per image.
+Starting inference round 2...
+[20260520T194312Z] Finished inference round 2 in 204.0578 seconds.
+Result: 1020.29ms per image.
+Starting inference round 3...
+[20260520T194635Z] Finished inference round 3 in 202.8732 seconds.
+Result: 1014.37ms per image.
+Successfully benchmarked efficientnet_b3_distilled_from_resnet101_T2_A0.5_S55_cifar100.pt
+
+Processing: efficientnet_b3_distilled_from_resnet101_T2_A0.5_S67_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260520T195001Z] Finished benchmarking in 202.1477 seconds.
+Result: 64.50% accuracy, 1010.74ms per image.
+Starting inference round 1...
+[20260520T195324Z] Finished inference round 1 in 202.6930 seconds.
+Result: 1013.46ms per image.
+Starting inference round 2...
+[20260520T195646Z] Finished inference round 2 in 202.4538 seconds.
+Result: 1012.27ms per image.
+Starting inference round 3...
+[20260520T200009Z] Finished inference round 3 in 202.6499 seconds.
+Result: 1013.25ms per image.
+Successfully benchmarked efficientnet_b3_distilled_from_resnet101_T2_A0.5_S67_cifar100.pt
+
+Processing: efficientnet_b3_distilled_from_resnet101_T2_A0.5_S94_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260520T200333Z] Finished benchmarking in 201.3750 seconds.
+Result: 62.00% accuracy, 1006.87ms per image.
+Starting inference round 1...
+[20260520T200654Z] Finished inference round 1 in 201.7240 seconds.
+Result: 1008.62ms per image.
+Starting inference round 2...
+[20260520T201016Z] Finished inference round 2 in 201.2178 seconds.
+Result: 1006.09ms per image.
+Starting inference round 3...
+[20260520T201337Z] Finished inference round 3 in 201.2139 seconds.
+Result: 1006.07ms per image.
+Successfully benchmarked efficientnet_b3_distilled_from_resnet101_T2_A0.5_S94_cifar100.pt
+
+Processing: efficientnet_b3_distilled_from_resnet101_T2_A0.75_S55_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260520T201702Z] Finished benchmarking in 201.6627 seconds.
+Result: 71.50% accuracy, 1008.31ms per image.
+Starting inference round 1...
+[20260520T202024Z] Finished inference round 1 in 201.9431 seconds.
+Result: 1009.72ms per image.
+Starting inference round 2...
+[20260520T202346Z] Finished inference round 2 in 202.3224 seconds.
+Result: 1011.61ms per image.
+Starting inference round 3...
+[20260520T202709Z] Finished inference round 3 in 203.0827 seconds.
+Result: 1015.41ms per image.
+Successfully benchmarked efficientnet_b3_distilled_from_resnet101_T2_A0.75_S55_cifar100.pt
+
+Processing: efficientnet_b3_distilled_from_resnet101_T2_A0.75_S67_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260520T203035Z] Finished benchmarking in 202.8416 seconds.
+Result: 68.00% accuracy, 1014.21ms per image.
+Starting inference round 1...
+[20260520T203358Z] Finished inference round 1 in 203.3853 seconds.
+Result: 1016.93ms per image.
+Starting inference round 2...
+[20260520T203721Z] Finished inference round 2 in 202.5129 seconds.
+Result: 1012.56ms per image.
+Starting inference round 3...
+[20260520T204042Z] Finished inference round 3 in 201.5552 seconds.
+Result: 1007.78ms per image.
+Successfully benchmarked efficientnet_b3_distilled_from_resnet101_T2_A0.75_S67_cifar100.pt
+
+Processing: efficientnet_b3_distilled_from_resnet101_T2_A0.75_S94_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260520T204407Z] Finished benchmarking in 202.1768 seconds.
+Result: 66.50% accuracy, 1010.88ms per image.
+Starting inference round 1...
+[20260520T204729Z] Finished inference round 1 in 201.8317 seconds.
+Result: 1009.16ms per image.
+Starting inference round 2...
+[20260520T205052Z] Finished inference round 2 in 203.6826 seconds.
+Result: 1018.41ms per image.
+Starting inference round 3...
+[20260520T205415Z] Finished inference round 3 in 202.9065 seconds.
+Result: 1014.53ms per image.
+Successfully benchmarked efficientnet_b3_distilled_from_resnet101_T2_A0.75_S94_cifar100.pt
+
+Processing: efficientnet_b3_distilled_from_resnet101_T3_A0.25_S55_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260520T205742Z] Finished benchmarking in 202.9343 seconds.
+Result: 74.50% accuracy, 1014.67ms per image.
+Starting inference round 1...
+[20260520T210105Z] Finished inference round 1 in 203.4088 seconds.
+Result: 1017.04ms per image.
+Starting inference round 2...
+[20260520T210428Z] Finished inference round 2 in 203.0296 seconds.
+Result: 1015.15ms per image.
+Starting inference round 3...
+[20260520T210752Z] Finished inference round 3 in 203.5168 seconds.
+Result: 1017.58ms per image.
+Successfully benchmarked efficientnet_b3_distilled_from_resnet101_T3_A0.25_S55_cifar100.pt
+
+Processing: efficientnet_b3_distilled_from_resnet101_T3_A0.25_S67_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260520T211117Z] Finished benchmarking in 202.9634 seconds.
+Result: 63.00% accuracy, 1014.82ms per image.
+Starting inference round 1...
+[20260520T211439Z] Finished inference round 1 in 202.3071 seconds.
+Result: 1011.54ms per image.
+Starting inference round 2...
+[20260520T211802Z] Finished inference round 2 in 202.3757 seconds.
+Result: 1011.88ms per image.
+Starting inference round 3...
+[20260520T212129Z] Finished inference round 3 in 206.9233 seconds.
+Result: 1034.62ms per image.
+Successfully benchmarked efficientnet_b3_distilled_from_resnet101_T3_A0.25_S67_cifar100.pt
+
+Processing: efficientnet_b3_distilled_from_resnet101_T3_A0.25_S94_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260520T212454Z] Finished benchmarking in 201.7859 seconds.
+Result: 68.50% accuracy, 1008.93ms per image.
+Starting inference round 1...
+[20260520T212817Z] Finished inference round 1 in 203.4633 seconds.
+Result: 1017.32ms per image.
+Starting inference round 2...
+[20260520T213140Z] Finished inference round 2 in 203.3489 seconds.
+Result: 1016.74ms per image.
+Starting inference round 3...
+[20260520T213503Z] Finished inference round 3 in 202.9074 seconds.
+Result: 1014.54ms per image.
+Successfully benchmarked efficientnet_b3_distilled_from_resnet101_T3_A0.25_S94_cifar100.pt
+
+Processing: efficientnet_b3_distilled_from_resnet101_T3_A0.5_S55_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260520T213831Z] Finished benchmarking in 203.8017 seconds.
+Result: 68.00% accuracy, 1019.01ms per image.
+Starting inference round 1...
+[20260520T214156Z] Finished inference round 1 in 204.7545 seconds.
+Result: 1023.77ms per image.
+Starting inference round 2...
+[20260520T214520Z] Finished inference round 2 in 204.5021 seconds.
+Result: 1022.51ms per image.
+Starting inference round 3...
+[20260520T214842Z] Finished inference round 3 in 202.1281 seconds.
+Result: 1010.64ms per image.
+Successfully benchmarked efficientnet_b3_distilled_from_resnet101_T3_A0.5_S55_cifar100.pt
+
+Processing: efficientnet_b3_distilled_from_resnet101_T3_A0.5_S67_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260520T215209Z] Finished benchmarking in 203.0020 seconds.
+Result: 72.50% accuracy, 1015.01ms per image.
+Starting inference round 1...
+[20260520T215531Z] Finished inference round 1 in 202.6283 seconds.
+Result: 1013.14ms per image.
+Starting inference round 2...
+[20260520T215856Z] Finished inference round 2 in 204.7626 seconds.
+Result: 1023.81ms per image.
+Starting inference round 3...
+[20260520T220220Z] Finished inference round 3 in 203.3471 seconds.
+Result: 1016.74ms per image.
+Successfully benchmarked efficientnet_b3_distilled_from_resnet101_T3_A0.5_S67_cifar100.pt
+
+Processing: efficientnet_b3_distilled_from_resnet101_T3_A0.5_S94_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260520T220546Z] Finished benchmarking in 203.5236 seconds.
+Result: 68.00% accuracy, 1017.62ms per image.
+Starting inference round 1...
+[20260520T220910Z] Finished inference round 1 in 203.3084 seconds.
+Result: 1016.54ms per image.
+Starting inference round 2...
+[20260520T221232Z] Finished inference round 2 in 202.6463 seconds.
+Result: 1013.23ms per image.
+Starting inference round 3...
+[20260520T221556Z] Finished inference round 3 in 203.4738 seconds.
+Result: 1017.37ms per image.
+Successfully benchmarked efficientnet_b3_distilled_from_resnet101_T3_A0.5_S94_cifar100.pt
+
+Processing: efficientnet_b3_distilled_from_resnet101_T3_A0.75_S55_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260520T221925Z] Finished benchmarking in 206.1707 seconds.
+Result: 72.50% accuracy, 1030.85ms per image.
+Starting inference round 1...
+[20260520T222250Z] Finished inference round 1 in 204.8113 seconds.
+Result: 1024.06ms per image.
+Starting inference round 2...
+[20260520T222617Z] Finished inference round 2 in 206.9857 seconds.
+Result: 1034.93ms per image.
+Starting inference round 3...
+[20260520T222944Z] Finished inference round 3 in 207.5240 seconds.
+Result: 1037.62ms per image.
+Successfully benchmarked efficientnet_b3_distilled_from_resnet101_T3_A0.75_S55_cifar100.pt
+
+Processing: efficientnet_b3_distilled_from_resnet101_T3_A0.75_S67_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260520T223309Z] Finished benchmarking in 201.5947 seconds.
+Result: 72.50% accuracy, 1007.97ms per image.
+Starting inference round 1...
+[20260520T223630Z] Finished inference round 1 in 200.7318 seconds.
+Result: 1003.66ms per image.
+Starting inference round 2...
+[20260520T223951Z] Finished inference round 2 in 201.6566 seconds.
+Result: 1008.28ms per image.
+Starting inference round 3...
+[20260520T224313Z] Finished inference round 3 in 201.5698 seconds.
+Result: 1007.85ms per image.
+Successfully benchmarked efficientnet_b3_distilled_from_resnet101_T3_A0.75_S67_cifar100.pt
+
+Processing: efficientnet_b3_distilled_from_resnet101_T3_A0.75_S94_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260520T224637Z] Finished benchmarking in 200.6778 seconds.
+Result: 71.00% accuracy, 1003.39ms per image.
+Starting inference round 1...
+[20260520T224959Z] Finished inference round 1 in 201.7725 seconds.
+Result: 1008.86ms per image.
+Starting inference round 2...
+[20260520T225323Z] Finished inference round 2 in 203.8470 seconds.
+Result: 1019.24ms per image.
+Starting inference round 3...
+[20260520T225645Z] Finished inference round 3 in 202.5977 seconds.
+Result: 1012.99ms per image.
+Successfully benchmarked efficientnet_b3_distilled_from_resnet101_T3_A0.75_S94_cifar100.pt
+
+Processing: efficientnet_b3_distilled_from_vitb16_T2_A0.25_S55_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260520T230010Z] Finished benchmarking in 201.7855 seconds.
+Result: 72.00% accuracy, 1008.93ms per image.
+Starting inference round 1...
+[20260520T230331Z] Finished inference round 1 in 201.2063 seconds.
+Result: 1006.03ms per image.
+Starting inference round 2...
+[20260520T230653Z] Finished inference round 2 in 202.2482 seconds.
+Result: 1011.24ms per image.
+Starting inference round 3...
+[20260520T231014Z] Finished inference round 3 in 200.9757 seconds.
+Result: 1004.88ms per image.
+Successfully benchmarked efficientnet_b3_distilled_from_vitb16_T2_A0.25_S55_cifar100.pt
+
+Processing: efficientnet_b3_distilled_from_vitb16_T2_A0.25_S67_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260520T231338Z] Finished benchmarking in 201.7723 seconds.
+Result: 66.00% accuracy, 1008.86ms per image.
+Starting inference round 1...
+[20260520T231659Z] Finished inference round 1 in 201.4235 seconds.
+Result: 1007.12ms per image.
+Starting inference round 2...
+[20260520T232021Z] Finished inference round 2 in 201.3245 seconds.
+Result: 1006.62ms per image.
+Starting inference round 3...
+[20260520T232341Z] Finished inference round 3 in 200.4976 seconds.
+Result: 1002.49ms per image.
+Successfully benchmarked efficientnet_b3_distilled_from_vitb16_T2_A0.25_S67_cifar100.pt
+
+Processing: efficientnet_b3_distilled_from_vitb16_T2_A0.25_S94_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260520T232706Z] Finished benchmarking in 202.3910 seconds.
+Result: 68.00% accuracy, 1011.95ms per image.
+Starting inference round 1...
+[20260520T233027Z] Finished inference round 1 in 200.7426 seconds.
+Result: 1003.71ms per image.
+Starting inference round 2...
+[20260520T233348Z] Finished inference round 2 in 201.5878 seconds.
+Result: 1007.94ms per image.
+Starting inference round 3...
+[20260520T233709Z] Finished inference round 3 in 201.0240 seconds.
+Result: 1005.12ms per image.
+Successfully benchmarked efficientnet_b3_distilled_from_vitb16_T2_A0.25_S94_cifar100.pt
+
+Processing: efficientnet_b3_distilled_from_vitb16_T2_A0.5_S55_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260520T234035Z] Finished benchmarking in 202.5119 seconds.
+Result: 70.00% accuracy, 1012.56ms per image.
+Starting inference round 1...
+[20260520T234356Z] Finished inference round 1 in 201.8603 seconds.
+Result: 1009.30ms per image.
+Starting inference round 2...
+[20260520T234719Z] Finished inference round 2 in 202.4590 seconds.
+Result: 1012.30ms per image.
+Starting inference round 3...
+[20260520T235043Z] Finished inference round 3 in 203.6450 seconds.
+Result: 1018.22ms per image.
+Successfully benchmarked efficientnet_b3_distilled_from_vitb16_T2_A0.5_S55_cifar100.pt
+
+Processing: efficientnet_b3_distilled_from_vitb16_T2_A0.5_S67_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260520T235408Z] Finished benchmarking in 202.1806 seconds.
+Result: 69.00% accuracy, 1010.90ms per image.
+Starting inference round 1...
+[20260520T235730Z] Finished inference round 1 in 202.7014 seconds.
+Result: 1013.51ms per image.
+Starting inference round 2...
+[20260521T000054Z] Finished inference round 2 in 203.7435 seconds.
+Result: 1018.72ms per image.
+Starting inference round 3...
+[20260521T000416Z] Finished inference round 3 in 201.9483 seconds.
+Result: 1009.74ms per image.
+Successfully benchmarked efficientnet_b3_distilled_from_vitb16_T2_A0.5_S67_cifar100.pt
+
+Processing: efficientnet_b3_distilled_from_vitb16_T2_A0.5_S94_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T000744Z] Finished benchmarking in 204.5218 seconds.
+Result: 70.00% accuracy, 1022.61ms per image.
+Starting inference round 1...
+[20260521T001107Z] Finished inference round 1 in 203.4335 seconds.
+Result: 1017.17ms per image.
+Starting inference round 2...
+[20260521T001431Z] Finished inference round 2 in 203.8438 seconds.
+Result: 1019.22ms per image.
+Starting inference round 3...
+[20260521T001753Z] Finished inference round 3 in 201.9616 seconds.
+Result: 1009.81ms per image.
+Successfully benchmarked efficientnet_b3_distilled_from_vitb16_T2_A0.5_S94_cifar100.pt
+
+Processing: efficientnet_b3_distilled_from_vitb16_T2_A0.75_S55_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T002121Z] Finished benchmarking in 205.4978 seconds.
+Result: 70.50% accuracy, 1027.49ms per image.
+Starting inference round 1...
+[20260521T002447Z] Finished inference round 1 in 206.3157 seconds.
+Result: 1031.58ms per image.
+Starting inference round 2...
+[20260521T002812Z] Finished inference round 2 in 205.2101 seconds.
+Result: 1026.05ms per image.
+Starting inference round 3...
+[20260521T003138Z] Finished inference round 3 in 205.3305 seconds.
+Result: 1026.65ms per image.
+Successfully benchmarked efficientnet_b3_distilled_from_vitb16_T2_A0.75_S55_cifar100.pt
+
+Processing: efficientnet_b3_distilled_from_vitb16_T2_A0.75_S67_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T003508Z] Finished benchmarking in 208.4686 seconds.
+Result: 65.00% accuracy, 1042.34ms per image.
+Starting inference round 1...
+[20260521T003833Z] Finished inference round 1 in 204.8361 seconds.
+Result: 1024.18ms per image.
+Starting inference round 2...
+[20260521T004159Z] Finished inference round 2 in 206.0062 seconds.
+Result: 1030.03ms per image.
+Starting inference round 3...
+[20260521T004528Z] Finished inference round 3 in 208.5974 seconds.
+Result: 1042.99ms per image.
+Successfully benchmarked efficientnet_b3_distilled_from_vitb16_T2_A0.75_S67_cifar100.pt
+
+Processing: efficientnet_b3_distilled_from_vitb16_T2_A0.75_S94_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T004858Z] Finished benchmarking in 207.9107 seconds.
+Result: 69.50% accuracy, 1039.55ms per image.
+Starting inference round 1...
+[20260521T005226Z] Finished inference round 1 in 208.4420 seconds.
+Result: 1042.21ms per image.
+Starting inference round 2...
+[20260521T005554Z] Finished inference round 2 in 208.1324 seconds.
+Result: 1040.66ms per image.
+Starting inference round 3...
+[20260521T005922Z] Finished inference round 3 in 208.1926 seconds.
+Result: 1040.96ms per image.
+Successfully benchmarked efficientnet_b3_distilled_from_vitb16_T2_A0.75_S94_cifar100.pt
+
+Processing: efficientnet_b3_distilled_from_vitb16_T3_A0.25_S55_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T010253Z] Finished benchmarking in 207.1871 seconds.
+Result: 68.50% accuracy, 1035.94ms per image.
+Starting inference round 1...
+[20260521T010621Z] Finished inference round 1 in 207.7664 seconds.
+Result: 1038.83ms per image.
+Starting inference round 2...
+[20260521T010950Z] Finished inference round 2 in 209.3775 seconds.
+Result: 1046.89ms per image.
+Starting inference round 3...
+[20260521T011319Z] Finished inference round 3 in 208.6338 seconds.
+Result: 1043.17ms per image.
+Successfully benchmarked efficientnet_b3_distilled_from_vitb16_T3_A0.25_S55_cifar100.pt
+
+Processing: efficientnet_b3_distilled_from_vitb16_T3_A0.25_S67_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T011651Z] Finished benchmarking in 209.4884 seconds.
+Result: 73.00% accuracy, 1047.44ms per image.
+Starting inference round 1...
+[20260521T012021Z] Finished inference round 1 in 210.0839 seconds.
+Result: 1050.42ms per image.
+Starting inference round 2...
+[20260521T012353Z] Finished inference round 2 in 211.3806 seconds.
+Result: 1056.90ms per image.
+Starting inference round 3...
+[20260521T012724Z] Finished inference round 3 in 211.4620 seconds.
+Result: 1057.31ms per image.
+Successfully benchmarked efficientnet_b3_distilled_from_vitb16_T3_A0.25_S67_cifar100.pt
+
+Processing: efficientnet_b3_distilled_from_vitb16_T3_A0.25_S94_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T013059Z] Finished benchmarking in 211.4472 seconds.
+Result: 71.50% accuracy, 1057.24ms per image.
+Starting inference round 1...
+[20260521T013430Z] Finished inference round 1 in 210.4979 seconds.
+Result: 1052.49ms per image.
+Starting inference round 2...
+[20260521T013800Z] Finished inference round 2 in 210.1091 seconds.
+Result: 1050.55ms per image.
+Starting inference round 3...
+[20260521T014130Z] Finished inference round 3 in 210.1155 seconds.
+Result: 1050.58ms per image.
+Successfully benchmarked efficientnet_b3_distilled_from_vitb16_T3_A0.25_S94_cifar100.pt
+
+Processing: efficientnet_b3_distilled_from_vitb16_T3_A0.5_S55_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T014504Z] Finished benchmarking in 211.6937 seconds.
+Result: 75.00% accuracy, 1058.47ms per image.
+Starting inference round 1...
+[20260521T014836Z] Finished inference round 1 in 212.0213 seconds.
+Result: 1060.11ms per image.
+Starting inference round 2...
+[20260521T015209Z] Finished inference round 2 in 212.4596 seconds.
+Result: 1062.30ms per image.
+Starting inference round 3...
+[20260521T015540Z] Finished inference round 3 in 211.4126 seconds.
+Result: 1057.06ms per image.
+Successfully benchmarked efficientnet_b3_distilled_from_vitb16_T3_A0.5_S55_cifar100.pt
+
+Processing: efficientnet_b3_distilled_from_vitb16_T3_A0.5_S67_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T015914Z] Finished benchmarking in 211.6405 seconds.
+Result: 75.00% accuracy, 1058.20ms per image.
+Starting inference round 1...
+[20260521T020245Z] Finished inference round 1 in 211.0852 seconds.
+Result: 1055.43ms per image.
+Starting inference round 2...
+[20260521T020614Z] Finished inference round 2 in 208.4818 seconds.
+Result: 1042.41ms per image.
+Starting inference round 3...
+[20260521T020942Z] Finished inference round 3 in 208.7793 seconds.
+Result: 1043.90ms per image.
+Successfully benchmarked efficientnet_b3_distilled_from_vitb16_T3_A0.5_S67_cifar100.pt
+
+Processing: efficientnet_b3_distilled_from_vitb16_T3_A0.5_S94_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T021317Z] Finished benchmarking in 211.2790 seconds.
+Result: 75.00% accuracy, 1056.39ms per image.
+Starting inference round 1...
+[20260521T021648Z] Finished inference round 1 in 211.3159 seconds.
+Result: 1056.58ms per image.
+Starting inference round 2...
+[20260521T022020Z] Finished inference round 2 in 211.2161 seconds.
+Result: 1056.08ms per image.
+Starting inference round 3...
+[20260521T022351Z] Finished inference round 3 in 211.6998 seconds.
+Result: 1058.50ms per image.
+Successfully benchmarked efficientnet_b3_distilled_from_vitb16_T3_A0.5_S94_cifar100.pt
+
+Processing: efficientnet_b3_distilled_from_vitb16_T3_A0.75_S55_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T022726Z] Finished benchmarking in 211.7450 seconds.
+Result: 70.50% accuracy, 1058.72ms per image.
+Starting inference round 1...
+[20260521T023057Z] Finished inference round 1 in 211.0080 seconds.
+Result: 1055.04ms per image.
+Starting inference round 2...
+[20260521T023428Z] Finished inference round 2 in 211.1613 seconds.
+Result: 1055.81ms per image.
+Starting inference round 3...
+[20260521T023800Z] Finished inference round 3 in 211.2815 seconds.
+Result: 1056.41ms per image.
+Successfully benchmarked efficientnet_b3_distilled_from_vitb16_T3_A0.75_S55_cifar100.pt
+
+Processing: efficientnet_b3_distilled_from_vitb16_T3_A0.75_S67_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T024134Z] Finished benchmarking in 211.3215 seconds.
+Result: 70.00% accuracy, 1056.61ms per image.
+Starting inference round 1...
+[20260521T024504Z] Finished inference round 1 in 209.7651 seconds.
+Result: 1048.83ms per image.
+Starting inference round 2...
+[20260521T024834Z] Finished inference round 2 in 209.9963 seconds.
+Result: 1049.98ms per image.
+Starting inference round 3...
+[20260521T025205Z] Finished inference round 3 in 210.9365 seconds.
+Result: 1054.68ms per image.
+Successfully benchmarked efficientnet_b3_distilled_from_vitb16_T3_A0.75_S67_cifar100.pt
+
+Processing: efficientnet_b3_distilled_from_vitb16_T3_A0.75_S94_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T025538Z] Finished benchmarking in 210.0936 seconds.
+Result: 69.50% accuracy, 1050.47ms per image.
+Starting inference round 1...
+[20260521T025904Z] Finished inference round 1 in 205.4455 seconds.
+Result: 1027.23ms per image.
+Starting inference round 2...
+[20260521T030228Z] Finished inference round 2 in 204.3006 seconds.
+Result: 1021.50ms per image.
+Starting inference round 3...
+[20260521T030554Z] Finished inference round 3 in 205.8092 seconds.
+Result: 1029.05ms per image.
+Successfully benchmarked efficientnet_b3_distilled_from_vitb16_T3_A0.75_S94_cifar100.pt
+
+Processing: mobilenet_v3_large_distilled_from_resnet101_T2_A0.25_S55_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T030645Z] Finished benchmarking in 49.2866 seconds.
+Result: 61.00% accuracy, 246.43ms per image.
+Starting inference round 1...
+[20260521T030733Z] Finished inference round 1 in 47.9872 seconds.
+Result: 239.94ms per image.
+Starting inference round 2...
+[20260521T030821Z] Finished inference round 2 in 47.8853 seconds.
+Result: 239.43ms per image.
+Starting inference round 3...
+[20260521T030909Z] Finished inference round 3 in 47.9097 seconds.
+Result: 239.55ms per image.
+Successfully benchmarked mobilenet_v3_large_distilled_from_resnet101_T2_A0.25_S55_cifar100.pt
+
+Processing: mobilenet_v3_large_distilled_from_resnet101_T2_A0.25_S67_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T030957Z] Finished benchmarking in 47.1121 seconds.
+Result: 64.50% accuracy, 235.56ms per image.
+Starting inference round 1...
+[20260521T031046Z] Finished inference round 1 in 48.0167 seconds.
+Result: 240.08ms per image.
+Starting inference round 2...
+[20260521T031132Z] Finished inference round 2 in 46.9323 seconds.
+Result: 234.66ms per image.
+Starting inference round 3...
+[20260521T031220Z] Finished inference round 3 in 47.2777 seconds.
+Result: 236.39ms per image.
+Successfully benchmarked mobilenet_v3_large_distilled_from_resnet101_T2_A0.25_S67_cifar100.pt
+
+Processing: mobilenet_v3_large_distilled_from_resnet101_T2_A0.25_S94_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T031309Z] Finished benchmarking in 48.0707 seconds.
+Result: 66.50% accuracy, 240.35ms per image.
+Starting inference round 1...
+[20260521T031358Z] Finished inference round 1 in 48.2578 seconds.
+Result: 241.29ms per image.
+Starting inference round 2...
+[20260521T031445Z] Finished inference round 2 in 47.8182 seconds.
+Result: 239.09ms per image.
+Starting inference round 3...
+[20260521T031533Z] Finished inference round 3 in 48.0178 seconds.
+Result: 240.09ms per image.
+Successfully benchmarked mobilenet_v3_large_distilled_from_resnet101_T2_A0.25_S94_cifar100.pt
+
+Processing: mobilenet_v3_large_distilled_from_resnet101_T2_A0.5_S55_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T031622Z] Finished benchmarking in 47.2110 seconds.
+Result: 65.50% accuracy, 236.05ms per image.
+Starting inference round 1...
+[20260521T031710Z] Finished inference round 1 in 48.0461 seconds.
+Result: 240.23ms per image.
+Starting inference round 2...
+[20260521T031759Z] Finished inference round 2 in 48.3067 seconds.
+Result: 241.53ms per image.
+Starting inference round 3...
+[20260521T031847Z] Finished inference round 3 in 48.3163 seconds.
+Result: 241.58ms per image.
+Successfully benchmarked mobilenet_v3_large_distilled_from_resnet101_T2_A0.5_S55_cifar100.pt
+
+Processing: mobilenet_v3_large_distilled_from_resnet101_T2_A0.5_S67_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T031937Z] Finished benchmarking in 48.7953 seconds.
+Result: 66.00% accuracy, 243.98ms per image.
+Starting inference round 1...
+[20260521T032026Z] Finished inference round 1 in 48.4565 seconds.
+Result: 242.28ms per image.
+Starting inference round 2...
+[20260521T032114Z] Finished inference round 2 in 48.2235 seconds.
+Result: 241.12ms per image.
+Starting inference round 3...
+[20260521T032202Z] Finished inference round 3 in 48.2206 seconds.
+Result: 241.10ms per image.
+Successfully benchmarked mobilenet_v3_large_distilled_from_resnet101_T2_A0.5_S67_cifar100.pt
+
+Processing: mobilenet_v3_large_distilled_from_resnet101_T2_A0.5_S94_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T032251Z] Finished benchmarking in 47.0721 seconds.
+Result: 65.50% accuracy, 235.36ms per image.
+Starting inference round 1...
+[20260521T032339Z] Finished inference round 1 in 48.0742 seconds.
+Result: 240.37ms per image.
+Starting inference round 2...
+[20260521T032427Z] Finished inference round 2 in 48.2294 seconds.
+Result: 241.15ms per image.
+Starting inference round 3...
+[20260521T032515Z] Finished inference round 3 in 48.3153 seconds.
+Result: 241.58ms per image.
+Successfully benchmarked mobilenet_v3_large_distilled_from_resnet101_T2_A0.5_S94_cifar100.pt
+
+Processing: mobilenet_v3_large_distilled_from_resnet101_T2_A0.75_S55_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T032605Z] Finished benchmarking in 47.9048 seconds.
+Result: 70.00% accuracy, 239.52ms per image.
+Starting inference round 1...
+[20260521T032653Z] Finished inference round 1 in 48.2160 seconds.
+Result: 241.08ms per image.
+Starting inference round 2...
+[20260521T032741Z] Finished inference round 2 in 47.3658 seconds.
+Result: 236.83ms per image.
+Starting inference round 3...
+[20260521T032829Z] Finished inference round 3 in 48.7645 seconds.
+Result: 243.82ms per image.
+Successfully benchmarked mobilenet_v3_large_distilled_from_resnet101_T2_A0.75_S55_cifar100.pt
+
+Processing: mobilenet_v3_large_distilled_from_resnet101_T2_A0.75_S67_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T032919Z] Finished benchmarking in 47.7341 seconds.
+Result: 68.00% accuracy, 238.67ms per image.
+Starting inference round 1...
+[20260521T033007Z] Finished inference round 1 in 47.8691 seconds.
+Result: 239.35ms per image.
+Starting inference round 2...
+[20260521T033054Z] Finished inference round 2 in 47.8976 seconds.
+Result: 239.49ms per image.
+Starting inference round 3...
+[20260521T033142Z] Finished inference round 3 in 48.0206 seconds.
+Result: 240.10ms per image.
+Successfully benchmarked mobilenet_v3_large_distilled_from_resnet101_T2_A0.75_S67_cifar100.pt
+
+Processing: mobilenet_v3_large_distilled_from_resnet101_T2_A0.75_S94_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T033232Z] Finished benchmarking in 48.4548 seconds.
+Result: 64.00% accuracy, 242.27ms per image.
+Starting inference round 1...
+[20260521T033321Z] Finished inference round 1 in 48.7454 seconds.
+Result: 243.73ms per image.
+Starting inference round 2...
+[20260521T033410Z] Finished inference round 2 in 48.4612 seconds.
+Result: 242.31ms per image.
+Starting inference round 3...
+[20260521T033458Z] Finished inference round 3 in 48.8057 seconds.
+Result: 244.03ms per image.
+Successfully benchmarked mobilenet_v3_large_distilled_from_resnet101_T2_A0.75_S94_cifar100.pt
+
+Processing: mobilenet_v3_large_distilled_from_resnet101_T3_A0.25_S55_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T033548Z] Finished benchmarking in 47.8339 seconds.
+Result: 68.50% accuracy, 239.17ms per image.
+Starting inference round 1...
+[20260521T033635Z] Finished inference round 1 in 47.5771 seconds.
+Result: 237.89ms per image.
+Starting inference round 2...
+[20260521T033723Z] Finished inference round 2 in 47.8789 seconds.
+Result: 239.39ms per image.
+Starting inference round 3...
+[20260521T033812Z] Finished inference round 3 in 48.5381 seconds.
+Result: 242.69ms per image.
+Successfully benchmarked mobilenet_v3_large_distilled_from_resnet101_T3_A0.25_S55_cifar100.pt
+
+Processing: mobilenet_v3_large_distilled_from_resnet101_T3_A0.25_S67_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T033902Z] Finished benchmarking in 48.6241 seconds.
+Result: 62.00% accuracy, 243.12ms per image.
+Starting inference round 1...
+[20260521T033950Z] Finished inference round 1 in 48.2069 seconds.
+Result: 241.03ms per image.
+Starting inference round 2...
+[20260521T034039Z] Finished inference round 2 in 48.8227 seconds.
+Result: 244.11ms per image.
+Starting inference round 3...
+[20260521T034127Z] Finished inference round 3 in 48.3961 seconds.
+Result: 241.98ms per image.
+Successfully benchmarked mobilenet_v3_large_distilled_from_resnet101_T3_A0.25_S67_cifar100.pt
+
+Processing: mobilenet_v3_large_distilled_from_resnet101_T3_A0.25_S94_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T034217Z] Finished benchmarking in 47.9465 seconds.
+Result: 66.50% accuracy, 239.73ms per image.
+Starting inference round 1...
+[20260521T034305Z] Finished inference round 1 in 48.2002 seconds.
+Result: 241.00ms per image.
+Starting inference round 2...
+[20260521T034353Z] Finished inference round 2 in 48.4117 seconds.
+Result: 242.06ms per image.
+Starting inference round 3...
+[20260521T034442Z] Finished inference round 3 in 48.3582 seconds.
+Result: 241.79ms per image.
+Successfully benchmarked mobilenet_v3_large_distilled_from_resnet101_T3_A0.25_S94_cifar100.pt
+
+Processing: mobilenet_v3_large_distilled_from_resnet101_T3_A0.5_S55_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T034532Z] Finished benchmarking in 48.5779 seconds.
+Result: 63.00% accuracy, 242.89ms per image.
+Starting inference round 1...
+[20260521T034620Z] Finished inference round 1 in 48.6254 seconds.
+Result: 243.13ms per image.
+Starting inference round 2...
+[20260521T034708Z] Finished inference round 2 in 48.1083 seconds.
+Result: 240.54ms per image.
+Starting inference round 3...
+[20260521T034757Z] Finished inference round 3 in 49.0009 seconds.
+Result: 245.00ms per image.
+Successfully benchmarked mobilenet_v3_large_distilled_from_resnet101_T3_A0.5_S55_cifar100.pt
+
+Processing: mobilenet_v3_large_distilled_from_resnet101_T3_A0.5_S67_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T034847Z] Finished benchmarking in 47.8465 seconds.
+Result: 67.00% accuracy, 239.23ms per image.
+Starting inference round 1...
+[20260521T034935Z] Finished inference round 1 in 48.0729 seconds.
+Result: 240.36ms per image.
+Starting inference round 2...
+[20260521T035024Z] Finished inference round 2 in 48.8634 seconds.
+Result: 244.32ms per image.
+Starting inference round 3...
+[20260521T035111Z] Finished inference round 3 in 47.2116 seconds.
+Result: 236.06ms per image.
+Successfully benchmarked mobilenet_v3_large_distilled_from_resnet101_T3_A0.5_S67_cifar100.pt
+
+Processing: mobilenet_v3_large_distilled_from_resnet101_T3_A0.5_S94_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T035200Z] Finished benchmarking in 47.4260 seconds.
+Result: 63.50% accuracy, 237.13ms per image.
+Starting inference round 1...
+[20260521T035247Z] Finished inference round 1 in 47.3011 seconds.
+Result: 236.51ms per image.
+Starting inference round 2...
+[20260521T035335Z] Finished inference round 2 in 47.4936 seconds.
+Result: 237.47ms per image.
+Starting inference round 3...
+[20260521T035422Z] Finished inference round 3 in 47.4558 seconds.
+Result: 237.28ms per image.
+Successfully benchmarked mobilenet_v3_large_distilled_from_resnet101_T3_A0.5_S94_cifar100.pt
+
+Processing: mobilenet_v3_large_distilled_from_resnet101_T3_A0.75_S55_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T035511Z] Finished benchmarking in 47.2291 seconds.
+Result: 68.50% accuracy, 236.15ms per image.
+Starting inference round 1...
+[20260521T035558Z] Finished inference round 1 in 46.8122 seconds.
+Result: 234.06ms per image.
+Starting inference round 2...
+[20260521T035645Z] Finished inference round 2 in 46.8880 seconds.
+Result: 234.44ms per image.
+Starting inference round 3...
+[20260521T035732Z] Finished inference round 3 in 46.9028 seconds.
+Result: 234.51ms per image.
+Successfully benchmarked mobilenet_v3_large_distilled_from_resnet101_T3_A0.75_S55_cifar100.pt
+
+Processing: mobilenet_v3_large_distilled_from_resnet101_T3_A0.75_S67_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T035820Z] Finished benchmarking in 47.3519 seconds.
+Result: 64.00% accuracy, 236.76ms per image.
+Starting inference round 1...
+[20260521T035908Z] Finished inference round 1 in 47.1396 seconds.
+Result: 235.70ms per image.
+Starting inference round 2...
+[20260521T035955Z] Finished inference round 2 in 47.2464 seconds.
+Result: 236.23ms per image.
+Starting inference round 3...
+[20260521T040042Z] Finished inference round 3 in 47.5249 seconds.
+Result: 237.62ms per image.
+Successfully benchmarked mobilenet_v3_large_distilled_from_resnet101_T3_A0.75_S67_cifar100.pt
+
+Processing: mobilenet_v3_large_distilled_from_resnet101_T3_A0.75_S94_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T040131Z] Finished benchmarking in 46.9546 seconds.
+Result: 67.50% accuracy, 234.77ms per image.
+Starting inference round 1...
+[20260521T040217Z] Finished inference round 1 in 46.5137 seconds.
+Result: 232.57ms per image.
+Starting inference round 2...
+[20260521T040305Z] Finished inference round 2 in 47.1777 seconds.
+Result: 235.89ms per image.
+Starting inference round 3...
+[20260521T040352Z] Finished inference round 3 in 47.0684 seconds.
+Result: 235.34ms per image.
+Successfully benchmarked mobilenet_v3_large_distilled_from_resnet101_T3_A0.75_S94_cifar100.pt
+
+Processing: mobilenet_v3_large_distilled_from_vitb16_T2_A0.25_S55_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T040441Z] Finished benchmarking in 47.6646 seconds.
+Result: 65.00% accuracy, 238.32ms per image.
+Starting inference round 1...
+[20260521T040529Z] Finished inference round 1 in 47.6551 seconds.
+Result: 238.28ms per image.
+Starting inference round 2...
+[20260521T040616Z] Finished inference round 2 in 47.3718 seconds.
+Result: 236.86ms per image.
+Starting inference round 3...
+[20260521T040703Z] Finished inference round 3 in 46.9940 seconds.
+Result: 234.97ms per image.
+Successfully benchmarked mobilenet_v3_large_distilled_from_vitb16_T2_A0.25_S55_cifar100.pt
+
+Processing: mobilenet_v3_large_distilled_from_vitb16_T2_A0.25_S67_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T040752Z] Finished benchmarking in 47.1701 seconds.
+Result: 65.00% accuracy, 235.85ms per image.
+Starting inference round 1...
+[20260521T040841Z] Finished inference round 1 in 48.9010 seconds.
+Result: 244.51ms per image.
+Starting inference round 2...
+[20260521T040929Z] Finished inference round 2 in 48.3520 seconds.
+Result: 241.76ms per image.
+Starting inference round 3...
+[20260521T041017Z] Finished inference round 3 in 47.8432 seconds.
+Result: 239.22ms per image.
+Successfully benchmarked mobilenet_v3_large_distilled_from_vitb16_T2_A0.25_S67_cifar100.pt
+
+Processing: mobilenet_v3_large_distilled_from_vitb16_T2_A0.25_S94_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T041107Z] Finished benchmarking in 48.6434 seconds.
+Result: 64.50% accuracy, 243.22ms per image.
+Starting inference round 1...
+[20260521T041155Z] Finished inference round 1 in 48.0757 seconds.
+Result: 240.38ms per image.
+Starting inference round 2...
+[20260521T041243Z] Finished inference round 2 in 48.3286 seconds.
+Result: 241.64ms per image.
+Starting inference round 3...
+[20260521T041332Z] Finished inference round 3 in 48.6440 seconds.
+Result: 243.22ms per image.
+Successfully benchmarked mobilenet_v3_large_distilled_from_vitb16_T2_A0.25_S94_cifar100.pt
+
+Processing: mobilenet_v3_large_distilled_from_vitb16_T2_A0.5_S55_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T041422Z] Finished benchmarking in 48.6707 seconds.
+Result: 66.00% accuracy, 243.35ms per image.
+Starting inference round 1...
+[20260521T041511Z] Finished inference round 1 in 48.6002 seconds.
+Result: 243.00ms per image.
+Starting inference round 2...
+[20260521T041600Z] Finished inference round 2 in 49.1192 seconds.
+Result: 245.60ms per image.
+Starting inference round 3...
+[20260521T041649Z] Finished inference round 3 in 48.6529 seconds.
+Result: 243.26ms per image.
+Successfully benchmarked mobilenet_v3_large_distilled_from_vitb16_T2_A0.5_S55_cifar100.pt
+
+Processing: mobilenet_v3_large_distilled_from_vitb16_T2_A0.5_S67_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T041739Z] Finished benchmarking in 48.3719 seconds.
+Result: 62.50% accuracy, 241.86ms per image.
+Starting inference round 1...
+[20260521T041827Z] Finished inference round 1 in 48.6681 seconds.
+Result: 243.34ms per image.
+Starting inference round 2...
+[20260521T041916Z] Finished inference round 2 in 48.4391 seconds.
+Result: 242.20ms per image.
+Starting inference round 3...
+[20260521T042004Z] Finished inference round 3 in 48.6628 seconds.
+Result: 243.31ms per image.
+Successfully benchmarked mobilenet_v3_large_distilled_from_vitb16_T2_A0.5_S67_cifar100.pt
+
+Processing: mobilenet_v3_large_distilled_from_vitb16_T2_A0.5_S94_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T042054Z] Finished benchmarking in 47.9789 seconds.
+Result: 65.00% accuracy, 239.89ms per image.
+Starting inference round 1...
+[20260521T042142Z] Finished inference round 1 in 47.6907 seconds.
+Result: 238.45ms per image.
+Starting inference round 2...
+[20260521T042229Z] Finished inference round 2 in 47.6805 seconds.
+Result: 238.40ms per image.
+Starting inference round 3...
+[20260521T042317Z] Finished inference round 3 in 47.3806 seconds.
+Result: 236.90ms per image.
+Successfully benchmarked mobilenet_v3_large_distilled_from_vitb16_T2_A0.5_S94_cifar100.pt
+
+Processing: mobilenet_v3_large_distilled_from_vitb16_T2_A0.75_S55_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T042407Z] Finished benchmarking in 48.4223 seconds.
+Result: 67.50% accuracy, 242.11ms per image.
+Starting inference round 1...
+[20260521T042455Z] Finished inference round 1 in 48.0182 seconds.
+Result: 240.09ms per image.
+Starting inference round 2...
+[20260521T042543Z] Finished inference round 2 in 48.6109 seconds.
+Result: 243.05ms per image.
+Starting inference round 3...
+[20260521T042632Z] Finished inference round 3 in 48.1999 seconds.
+Result: 241.00ms per image.
+Successfully benchmarked mobilenet_v3_large_distilled_from_vitb16_T2_A0.75_S55_cifar100.pt
+
+Processing: mobilenet_v3_large_distilled_from_vitb16_T2_A0.75_S67_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T042721Z] Finished benchmarking in 47.4708 seconds.
+Result: 65.50% accuracy, 237.35ms per image.
+Starting inference round 1...
+[20260521T042808Z] Finished inference round 1 in 47.8436 seconds.
+Result: 239.22ms per image.
+Starting inference round 2...
+[20260521T042856Z] Finished inference round 2 in 47.9869 seconds.
+Result: 239.93ms per image.
+Starting inference round 3...
+[20260521T042944Z] Finished inference round 3 in 47.8429 seconds.
+Result: 239.21ms per image.
+Successfully benchmarked mobilenet_v3_large_distilled_from_vitb16_T2_A0.75_S67_cifar100.pt
+
+Processing: mobilenet_v3_large_distilled_from_vitb16_T2_A0.75_S94_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T043034Z] Finished benchmarking in 48.6077 seconds.
+Result: 66.00% accuracy, 243.04ms per image.
+Starting inference round 1...
+[20260521T043123Z] Finished inference round 1 in 48.1230 seconds.
+Result: 240.62ms per image.
+Starting inference round 2...
+[20260521T043211Z] Finished inference round 2 in 48.3806 seconds.
+Result: 241.90ms per image.
+Starting inference round 3...
+[20260521T043259Z] Finished inference round 3 in 48.5279 seconds.
+Result: 242.64ms per image.
+Successfully benchmarked mobilenet_v3_large_distilled_from_vitb16_T2_A0.75_S94_cifar100.pt
+
+Processing: mobilenet_v3_large_distilled_from_vitb16_T3_A0.25_S55_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T043349Z] Finished benchmarking in 48.3466 seconds.
+Result: 64.50% accuracy, 241.73ms per image.
+Starting inference round 1...
+[20260521T043438Z] Finished inference round 1 in 48.1161 seconds.
+Result: 240.58ms per image.
+Starting inference round 2...
+[20260521T043526Z] Finished inference round 2 in 48.2971 seconds.
+Result: 241.49ms per image.
+Starting inference round 3...
+[20260521T043614Z] Finished inference round 3 in 47.8772 seconds.
+Result: 239.39ms per image.
+Successfully benchmarked mobilenet_v3_large_distilled_from_vitb16_T3_A0.25_S55_cifar100.pt
+
+Processing: mobilenet_v3_large_distilled_from_vitb16_T3_A0.25_S67_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T043703Z] Finished benchmarking in 48.5830 seconds.
+Result: 67.00% accuracy, 242.92ms per image.
+Starting inference round 1...
+[20260521T043752Z] Finished inference round 1 in 48.6387 seconds.
+Result: 243.19ms per image.
+Starting inference round 2...
+[20260521T043841Z] Finished inference round 2 in 48.6749 seconds.
+Result: 243.37ms per image.
+Starting inference round 3...
+[20260521T043929Z] Finished inference round 3 in 48.3917 seconds.
+Result: 241.96ms per image.
+Successfully benchmarked mobilenet_v3_large_distilled_from_vitb16_T3_A0.25_S67_cifar100.pt
+
+Processing: mobilenet_v3_large_distilled_from_vitb16_T3_A0.25_S94_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T044019Z] Finished benchmarking in 48.4962 seconds.
+Result: 67.00% accuracy, 242.48ms per image.
+Starting inference round 1...
+[20260521T044107Z] Finished inference round 1 in 48.4211 seconds.
+Result: 242.11ms per image.
+Starting inference round 2...
+[20260521T044156Z] Finished inference round 2 in 48.9097 seconds.
+Result: 244.55ms per image.
+Starting inference round 3...
+[20260521T044245Z] Finished inference round 3 in 48.3051 seconds.
+Result: 241.53ms per image.
+Successfully benchmarked mobilenet_v3_large_distilled_from_vitb16_T3_A0.25_S94_cifar100.pt
+
+Processing: mobilenet_v3_large_distilled_from_vitb16_T3_A0.5_S55_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T044335Z] Finished benchmarking in 48.7719 seconds.
+Result: 67.50% accuracy, 243.86ms per image.
+Starting inference round 1...
+[20260521T044424Z] Finished inference round 1 in 48.6492 seconds.
+Result: 243.25ms per image.
+Starting inference round 2...
+[20260521T044512Z] Finished inference round 2 in 48.5425 seconds.
+Result: 242.71ms per image.
+Starting inference round 3...
+[20260521T044601Z] Finished inference round 3 in 48.4819 seconds.
+Result: 242.41ms per image.
+Successfully benchmarked mobilenet_v3_large_distilled_from_vitb16_T3_A0.5_S55_cifar100.pt
+
+Processing: mobilenet_v3_large_distilled_from_vitb16_T3_A0.5_S67_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T044651Z] Finished benchmarking in 48.7826 seconds.
+Result: 63.50% accuracy, 243.91ms per image.
+Starting inference round 1...
+[20260521T044739Z] Finished inference round 1 in 48.5534 seconds.
+Result: 242.77ms per image.
+Starting inference round 2...
+[20260521T044828Z] Finished inference round 2 in 48.5302 seconds.
+Result: 242.65ms per image.
+Starting inference round 3...
+[20260521T044916Z] Finished inference round 3 in 48.3440 seconds.
+Result: 241.72ms per image.
+Successfully benchmarked mobilenet_v3_large_distilled_from_vitb16_T3_A0.5_S67_cifar100.pt
+
+Processing: mobilenet_v3_large_distilled_from_vitb16_T3_A0.5_S94_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T045006Z] Finished benchmarking in 48.4973 seconds.
+Result: 66.00% accuracy, 242.49ms per image.
+Starting inference round 1...
+[20260521T045055Z] Finished inference round 1 in 48.6544 seconds.
+Result: 243.27ms per image.
+Starting inference round 2...
+[20260521T045143Z] Finished inference round 2 in 48.3005 seconds.
+Result: 241.50ms per image.
+Starting inference round 3...
+[20260521T045232Z] Finished inference round 3 in 48.2681 seconds.
+Result: 241.34ms per image.
+Successfully benchmarked mobilenet_v3_large_distilled_from_vitb16_T3_A0.5_S94_cifar100.pt
+
+Processing: mobilenet_v3_large_distilled_from_vitb16_T3_A0.75_S55_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T045321Z] Finished benchmarking in 48.3775 seconds.
+Result: 73.50% accuracy, 241.89ms per image.
+Starting inference round 1...
+[20260521T045409Z] Finished inference round 1 in 48.1137 seconds.
+Result: 240.57ms per image.
+Starting inference round 2...
+[20260521T045457Z] Finished inference round 2 in 48.0893 seconds.
+Result: 240.45ms per image.
+Starting inference round 3...
+[20260521T045546Z] Finished inference round 3 in 48.0795 seconds.
+Result: 240.40ms per image.
+Successfully benchmarked mobilenet_v3_large_distilled_from_vitb16_T3_A0.75_S55_cifar100.pt
+
+Processing: mobilenet_v3_large_distilled_from_vitb16_T3_A0.75_S67_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T045635Z] Finished benchmarking in 48.3820 seconds.
+Result: 68.50% accuracy, 241.91ms per image.
+Starting inference round 1...
+[20260521T045724Z] Finished inference round 1 in 48.6086 seconds.
+Result: 243.04ms per image.
+Starting inference round 2...
+[20260521T045813Z] Finished inference round 2 in 48.6217 seconds.
+Result: 243.11ms per image.
+Starting inference round 3...
+[20260521T045901Z] Finished inference round 3 in 48.4266 seconds.
+Result: 242.13ms per image.
+Successfully benchmarked mobilenet_v3_large_distilled_from_vitb16_T3_A0.75_S67_cifar100.pt
+
+Processing: mobilenet_v3_large_distilled_from_vitb16_T3_A0.75_S94_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T045951Z] Finished benchmarking in 48.3907 seconds.
+Result: 66.00% accuracy, 241.95ms per image.
+Starting inference round 1...
+[20260521T050039Z] Finished inference round 1 in 48.2695 seconds.
+Result: 241.35ms per image.
+Starting inference round 2...
+[20260521T050127Z] Finished inference round 2 in 47.6503 seconds.
+Result: 238.25ms per image.
+Starting inference round 3...
+[20260521T050215Z] Finished inference round 3 in 47.9220 seconds.
+Result: 239.61ms per image.
+Successfully benchmarked mobilenet_v3_large_distilled_from_vitb16_T3_A0.75_S94_cifar100.pt
+
+Processing: mobilenet_v3_small_distilled_from_resnet101_T2_A0.25_S55_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T050229Z] Finished benchmarking in 13.1472 seconds.
+Result: 61.00% accuracy, 65.74ms per image.
+Starting inference round 1...
+[20260521T050242Z] Finished inference round 1 in 13.1126 seconds.
+Result: 65.56ms per image.
+Starting inference round 2...
+[20260521T050255Z] Finished inference round 2 in 13.2164 seconds.
+Result: 66.08ms per image.
+Starting inference round 3...
+[20260521T050308Z] Finished inference round 3 in 13.0809 seconds.
+Result: 65.40ms per image.
+Successfully benchmarked mobilenet_v3_small_distilled_from_resnet101_T2_A0.25_S55_cifar100.pt
+
+Processing: mobilenet_v3_small_distilled_from_resnet101_T2_A0.25_S67_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T050322Z] Finished benchmarking in 13.3044 seconds.
+Result: 59.00% accuracy, 66.52ms per image.
+Starting inference round 1...
+[20260521T050336Z] Finished inference round 1 in 13.1610 seconds.
+Result: 65.80ms per image.
+Starting inference round 2...
+[20260521T050349Z] Finished inference round 2 in 13.2005 seconds.
+Result: 66.00ms per image.
+Starting inference round 3...
+[20260521T050402Z] Finished inference round 3 in 13.0839 seconds.
+Result: 65.42ms per image.
+Successfully benchmarked mobilenet_v3_small_distilled_from_resnet101_T2_A0.25_S67_cifar100.pt
+
+Processing: mobilenet_v3_small_distilled_from_resnet101_T2_A0.25_S94_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T050416Z] Finished benchmarking in 13.1414 seconds.
+Result: 61.00% accuracy, 65.71ms per image.
+Starting inference round 1...
+[20260521T050429Z] Finished inference round 1 in 13.1730 seconds.
+Result: 65.86ms per image.
+Starting inference round 2...
+[20260521T050442Z] Finished inference round 2 in 13.2084 seconds.
+Result: 66.04ms per image.
+Starting inference round 3...
+[20260521T050455Z] Finished inference round 3 in 13.1429 seconds.
+Result: 65.71ms per image.
+Successfully benchmarked mobilenet_v3_small_distilled_from_resnet101_T2_A0.25_S94_cifar100.pt
+
+Processing: mobilenet_v3_small_distilled_from_resnet101_T2_A0.5_S55_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T050509Z] Finished benchmarking in 13.0767 seconds.
+Result: 58.50% accuracy, 65.38ms per image.
+Starting inference round 1...
+[20260521T050522Z] Finished inference round 1 in 13.0656 seconds.
+Result: 65.33ms per image.
+Starting inference round 2...
+[20260521T050535Z] Finished inference round 2 in 13.0274 seconds.
+Result: 65.14ms per image.
+Starting inference round 3...
+[20260521T050548Z] Finished inference round 3 in 13.0192 seconds.
+Result: 65.10ms per image.
+Successfully benchmarked mobilenet_v3_small_distilled_from_resnet101_T2_A0.5_S55_cifar100.pt
+
+Processing: mobilenet_v3_small_distilled_from_resnet101_T2_A0.5_S67_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T050602Z] Finished benchmarking in 13.2109 seconds.
+Result: 62.50% accuracy, 66.05ms per image.
+Starting inference round 1...
+[20260521T050615Z] Finished inference round 1 in 13.0623 seconds.
+Result: 65.31ms per image.
+Starting inference round 2...
+[20260521T050628Z] Finished inference round 2 in 13.0944 seconds.
+Result: 65.47ms per image.
+Starting inference round 3...
+[20260521T050642Z] Finished inference round 3 in 13.1189 seconds.
+Result: 65.59ms per image.
+Successfully benchmarked mobilenet_v3_small_distilled_from_resnet101_T2_A0.5_S67_cifar100.pt
+
+Processing: mobilenet_v3_small_distilled_from_resnet101_T2_A0.5_S94_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T050656Z] Finished benchmarking in 13.1926 seconds.
+Result: 61.00% accuracy, 65.96ms per image.
+Starting inference round 1...
+[20260521T050709Z] Finished inference round 1 in 13.0180 seconds.
+Result: 65.09ms per image.
+Starting inference round 2...
+[20260521T050722Z] Finished inference round 2 in 13.0629 seconds.
+Result: 65.31ms per image.
+Starting inference round 3...
+[20260521T050735Z] Finished inference round 3 in 13.1373 seconds.
+Result: 65.69ms per image.
+Successfully benchmarked mobilenet_v3_small_distilled_from_resnet101_T2_A0.5_S94_cifar100.pt
+
+Processing: mobilenet_v3_small_distilled_from_resnet101_T2_A0.75_S55_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T050749Z] Finished benchmarking in 13.1708 seconds.
+Result: 63.00% accuracy, 65.85ms per image.
+Starting inference round 1...
+[20260521T050802Z] Finished inference round 1 in 13.0913 seconds.
+Result: 65.46ms per image.
+Starting inference round 2...
+[20260521T050815Z] Finished inference round 2 in 13.1584 seconds.
+Result: 65.79ms per image.
+Starting inference round 3...
+[20260521T050828Z] Finished inference round 3 in 13.1619 seconds.
+Result: 65.81ms per image.
+Successfully benchmarked mobilenet_v3_small_distilled_from_resnet101_T2_A0.75_S55_cifar100.pt
+
+Processing: mobilenet_v3_small_distilled_from_resnet101_T2_A0.75_S67_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T050842Z] Finished benchmarking in 13.2121 seconds.
+Result: 59.50% accuracy, 66.06ms per image.
+Starting inference round 1...
+[20260521T050856Z] Finished inference round 1 in 13.1875 seconds.
+Result: 65.94ms per image.
+Starting inference round 2...
+[20260521T050909Z] Finished inference round 2 in 13.0849 seconds.
+Result: 65.42ms per image.
+Starting inference round 3...
+[20260521T050922Z] Finished inference round 3 in 13.1372 seconds.
+Result: 65.69ms per image.
+Successfully benchmarked mobilenet_v3_small_distilled_from_resnet101_T2_A0.75_S67_cifar100.pt
+
+Processing: mobilenet_v3_small_distilled_from_resnet101_T2_A0.75_S94_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T050936Z] Finished benchmarking in 13.1908 seconds.
+Result: 57.00% accuracy, 65.95ms per image.
+Starting inference round 1...
+[20260521T050949Z] Finished inference round 1 in 13.1605 seconds.
+Result: 65.80ms per image.
+Starting inference round 2...
+[20260521T051002Z] Finished inference round 2 in 13.1754 seconds.
+Result: 65.88ms per image.
+Starting inference round 3...
+[20260521T051015Z] Finished inference round 3 in 13.1042 seconds.
+Result: 65.52ms per image.
+Successfully benchmarked mobilenet_v3_small_distilled_from_resnet101_T2_A0.75_S94_cifar100.pt
+
+Processing: mobilenet_v3_small_distilled_from_resnet101_T3_A0.25_S55_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T051029Z] Finished benchmarking in 13.1550 seconds.
+Result: 60.00% accuracy, 65.78ms per image.
+Starting inference round 1...
+[20260521T051043Z] Finished inference round 1 in 13.0989 seconds.
+Result: 65.49ms per image.
+Starting inference round 2...
+[20260521T051056Z] Finished inference round 2 in 13.0493 seconds.
+Result: 65.25ms per image.
+Starting inference round 3...
+[20260521T051109Z] Finished inference round 3 in 13.1220 seconds.
+Result: 65.61ms per image.
+Successfully benchmarked mobilenet_v3_small_distilled_from_resnet101_T3_A0.25_S55_cifar100.pt
+
+Processing: mobilenet_v3_small_distilled_from_resnet101_T3_A0.25_S67_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T051123Z] Finished benchmarking in 13.1731 seconds.
+Result: 61.50% accuracy, 65.87ms per image.
+Starting inference round 1...
+[20260521T051136Z] Finished inference round 1 in 13.1115 seconds.
+Result: 65.56ms per image.
+Starting inference round 2...
+[20260521T051149Z] Finished inference round 2 in 13.1270 seconds.
+Result: 65.63ms per image.
+Starting inference round 3...
+[20260521T051202Z] Finished inference round 3 in 13.1781 seconds.
+Result: 65.89ms per image.
+Successfully benchmarked mobilenet_v3_small_distilled_from_resnet101_T3_A0.25_S67_cifar100.pt
+
+Processing: mobilenet_v3_small_distilled_from_resnet101_T3_A0.25_S94_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T051216Z] Finished benchmarking in 13.1063 seconds.
+Result: 61.50% accuracy, 65.53ms per image.
+Starting inference round 1...
+[20260521T051229Z] Finished inference round 1 in 13.1329 seconds.
+Result: 65.66ms per image.
+Starting inference round 2...
+[20260521T051242Z] Finished inference round 2 in 13.1977 seconds.
+Result: 65.99ms per image.
+Starting inference round 3...
+[20260521T051256Z] Finished inference round 3 in 13.1228 seconds.
+Result: 65.61ms per image.
+Successfully benchmarked mobilenet_v3_small_distilled_from_resnet101_T3_A0.25_S94_cifar100.pt
+
+Processing: mobilenet_v3_small_distilled_from_resnet101_T3_A0.5_S55_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T051309Z] Finished benchmarking in 13.1747 seconds.
+Result: 59.50% accuracy, 65.87ms per image.
+Starting inference round 1...
+[20260521T051323Z] Finished inference round 1 in 13.3211 seconds.
+Result: 66.61ms per image.
+Starting inference round 2...
+[20260521T051336Z] Finished inference round 2 in 13.0997 seconds.
+Result: 65.50ms per image.
+Starting inference round 3...
+[20260521T051349Z] Finished inference round 3 in 13.1299 seconds.
+Result: 65.65ms per image.
+Successfully benchmarked mobilenet_v3_small_distilled_from_resnet101_T3_A0.5_S55_cifar100.pt
+
+Processing: mobilenet_v3_small_distilled_from_resnet101_T3_A0.5_S67_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T051403Z] Finished benchmarking in 13.1797 seconds.
+Result: 62.00% accuracy, 65.90ms per image.
+Starting inference round 1...
+[20260521T051416Z] Finished inference round 1 in 13.2114 seconds.
+Result: 66.06ms per image.
+Starting inference round 2...
+[20260521T051430Z] Finished inference round 2 in 13.1434 seconds.
+Result: 65.72ms per image.
+Starting inference round 3...
+[20260521T051443Z] Finished inference round 3 in 13.1846 seconds.
+Result: 65.92ms per image.
+Successfully benchmarked mobilenet_v3_small_distilled_from_resnet101_T3_A0.5_S67_cifar100.pt
+
+Processing: mobilenet_v3_small_distilled_from_resnet101_T3_A0.5_S94_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T051457Z] Finished benchmarking in 13.1703 seconds.
+Result: 63.00% accuracy, 65.85ms per image.
+Starting inference round 1...
+[20260521T051510Z] Finished inference round 1 in 13.3115 seconds.
+Result: 66.56ms per image.
+Starting inference round 2...
+[20260521T051523Z] Finished inference round 2 in 13.1949 seconds.
+Result: 65.97ms per image.
+Starting inference round 3...
+[20260521T051537Z] Finished inference round 3 in 13.1448 seconds.
+Result: 65.72ms per image.
+Successfully benchmarked mobilenet_v3_small_distilled_from_resnet101_T3_A0.5_S94_cifar100.pt
+
+Processing: mobilenet_v3_small_distilled_from_resnet101_T3_A0.75_S55_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T051550Z] Finished benchmarking in 13.1321 seconds.
+Result: 62.00% accuracy, 65.66ms per image.
+Starting inference round 1...
+[20260521T051604Z] Finished inference round 1 in 13.0967 seconds.
+Result: 65.48ms per image.
+Starting inference round 2...
+[20260521T051617Z] Finished inference round 2 in 13.1978 seconds.
+Result: 65.99ms per image.
+Starting inference round 3...
+[20260521T051630Z] Finished inference round 3 in 13.1795 seconds.
+Result: 65.90ms per image.
+Successfully benchmarked mobilenet_v3_small_distilled_from_resnet101_T3_A0.75_S55_cifar100.pt
+
+Processing: mobilenet_v3_small_distilled_from_resnet101_T3_A0.75_S67_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T051644Z] Finished benchmarking in 13.1427 seconds.
+Result: 62.00% accuracy, 65.71ms per image.
+Starting inference round 1...
+[20260521T051657Z] Finished inference round 1 in 13.0870 seconds.
+Result: 65.43ms per image.
+Starting inference round 2...
+[20260521T051710Z] Finished inference round 2 in 13.2204 seconds.
+Result: 66.10ms per image.
+Starting inference round 3...
+[20260521T051724Z] Finished inference round 3 in 13.1864 seconds.
+Result: 65.93ms per image.
+Successfully benchmarked mobilenet_v3_small_distilled_from_resnet101_T3_A0.75_S67_cifar100.pt
+
+Processing: mobilenet_v3_small_distilled_from_resnet101_T3_A0.75_S94_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T051738Z] Finished benchmarking in 13.1986 seconds.
+Result: 63.00% accuracy, 65.99ms per image.
+Starting inference round 1...
+[20260521T051751Z] Finished inference round 1 in 13.1629 seconds.
+Result: 65.81ms per image.
+Starting inference round 2...
+[20260521T051804Z] Finished inference round 2 in 13.1554 seconds.
+Result: 65.78ms per image.
+Starting inference round 3...
+[20260521T051817Z] Finished inference round 3 in 13.2743 seconds.
+Result: 66.37ms per image.
+Successfully benchmarked mobilenet_v3_small_distilled_from_resnet101_T3_A0.75_S94_cifar100.pt
+
+Processing: mobilenet_v3_small_distilled_from_vitb16_T2_A0.25_S55_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T051831Z] Finished benchmarking in 13.1908 seconds.
+Result: 61.00% accuracy, 65.95ms per image.
+Starting inference round 1...
+[20260521T051845Z] Finished inference round 1 in 13.1884 seconds.
+Result: 65.94ms per image.
+Starting inference round 2...
+[20260521T051858Z] Finished inference round 2 in 13.1508 seconds.
+Result: 65.75ms per image.
+Starting inference round 3...
+[20260521T051911Z] Finished inference round 3 in 13.2431 seconds.
+Result: 66.22ms per image.
+Successfully benchmarked mobilenet_v3_small_distilled_from_vitb16_T2_A0.25_S55_cifar100.pt
+
+Processing: mobilenet_v3_small_distilled_from_vitb16_T2_A0.25_S67_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T051925Z] Finished benchmarking in 13.2574 seconds.
+Result: 57.00% accuracy, 66.29ms per image.
+Starting inference round 1...
+[20260521T051938Z] Finished inference round 1 in 13.2243 seconds.
+Result: 66.12ms per image.
+Starting inference round 2...
+[20260521T051951Z] Finished inference round 2 in 13.1254 seconds.
+Result: 65.63ms per image.
+Starting inference round 3...
+[20260521T052004Z] Finished inference round 3 in 13.2163 seconds.
+Result: 66.08ms per image.
+Successfully benchmarked mobilenet_v3_small_distilled_from_vitb16_T2_A0.25_S67_cifar100.pt
+
+Processing: mobilenet_v3_small_distilled_from_vitb16_T2_A0.25_S94_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T052019Z] Finished benchmarking in 13.0738 seconds.
+Result: 58.50% accuracy, 65.37ms per image.
+Starting inference round 1...
+[20260521T052032Z] Finished inference round 1 in 12.9573 seconds.
+Result: 64.79ms per image.
+Starting inference round 2...
+[20260521T052045Z] Finished inference round 2 in 13.0301 seconds.
+Result: 65.15ms per image.
+Starting inference round 3...
+[20260521T052058Z] Finished inference round 3 in 12.8771 seconds.
+Result: 64.39ms per image.
+Successfully benchmarked mobilenet_v3_small_distilled_from_vitb16_T2_A0.25_S94_cifar100.pt
+
+Processing: mobilenet_v3_small_distilled_from_vitb16_T2_A0.5_S55_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T052111Z] Finished benchmarking in 12.9763 seconds.
+Result: 63.50% accuracy, 64.88ms per image.
+Starting inference round 1...
+[20260521T052124Z] Finished inference round 1 in 12.9923 seconds.
+Result: 64.96ms per image.
+Starting inference round 2...
+[20260521T052137Z] Finished inference round 2 in 12.9113 seconds.
+Result: 64.56ms per image.
+Starting inference round 3...
+[20260521T052150Z] Finished inference round 3 in 12.9563 seconds.
+Result: 64.78ms per image.
+Successfully benchmarked mobilenet_v3_small_distilled_from_vitb16_T2_A0.5_S55_cifar100.pt
+
+Processing: mobilenet_v3_small_distilled_from_vitb16_T2_A0.5_S67_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T052204Z] Finished benchmarking in 12.9590 seconds.
+Result: 64.00% accuracy, 64.79ms per image.
+Starting inference round 1...
+[20260521T052217Z] Finished inference round 1 in 13.0711 seconds.
+Result: 65.36ms per image.
+Starting inference round 2...
+[20260521T052230Z] Finished inference round 2 in 12.9180 seconds.
+Result: 64.59ms per image.
+Starting inference round 3...
+[20260521T052243Z] Finished inference round 3 in 12.9525 seconds.
+Result: 64.76ms per image.
+Successfully benchmarked mobilenet_v3_small_distilled_from_vitb16_T2_A0.5_S67_cifar100.pt
+
+Processing: mobilenet_v3_small_distilled_from_vitb16_T2_A0.5_S94_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T052257Z] Finished benchmarking in 12.8544 seconds.
+Result: 63.00% accuracy, 64.27ms per image.
+Starting inference round 1...
+[20260521T052310Z] Finished inference round 1 in 12.9078 seconds.
+Result: 64.54ms per image.
+Starting inference round 2...
+[20260521T052323Z] Finished inference round 2 in 13.0233 seconds.
+Result: 65.12ms per image.
+Starting inference round 3...
+[20260521T052336Z] Finished inference round 3 in 12.9573 seconds.
+Result: 64.79ms per image.
+Successfully benchmarked mobilenet_v3_small_distilled_from_vitb16_T2_A0.5_S94_cifar100.pt
+
+Processing: mobilenet_v3_small_distilled_from_vitb16_T2_A0.75_S55_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T052350Z] Finished benchmarking in 13.0221 seconds.
+Result: 61.50% accuracy, 65.11ms per image.
+Starting inference round 1...
+[20260521T052403Z] Finished inference round 1 in 12.9725 seconds.
+Result: 64.86ms per image.
+Starting inference round 2...
+[20260521T052416Z] Finished inference round 2 in 13.0945 seconds.
+Result: 65.47ms per image.
+Starting inference round 3...
+[20260521T052429Z] Finished inference round 3 in 12.9065 seconds.
+Result: 64.53ms per image.
+Successfully benchmarked mobilenet_v3_small_distilled_from_vitb16_T2_A0.75_S55_cifar100.pt
+
+Processing: mobilenet_v3_small_distilled_from_vitb16_T2_A0.75_S67_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T052442Z] Finished benchmarking in 13.0329 seconds.
+Result: 64.50% accuracy, 65.16ms per image.
+Starting inference round 1...
+[20260521T052455Z] Finished inference round 1 in 12.9154 seconds.
+Result: 64.58ms per image.
+Starting inference round 2...
+[20260521T052508Z] Finished inference round 2 in 13.0375 seconds.
+Result: 65.19ms per image.
+Starting inference round 3...
+[20260521T052521Z] Finished inference round 3 in 12.9491 seconds.
+Result: 64.75ms per image.
+Successfully benchmarked mobilenet_v3_small_distilled_from_vitb16_T2_A0.75_S67_cifar100.pt
+
+Processing: mobilenet_v3_small_distilled_from_vitb16_T2_A0.75_S94_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T052535Z] Finished benchmarking in 13.0233 seconds.
+Result: 64.50% accuracy, 65.12ms per image.
+Starting inference round 1...
+[20260521T052548Z] Finished inference round 1 in 13.0552 seconds.
+Result: 65.28ms per image.
+Starting inference round 2...
+[20260521T052601Z] Finished inference round 2 in 12.9021 seconds.
+Result: 64.51ms per image.
+Starting inference round 3...
+[20260521T052614Z] Finished inference round 3 in 12.9509 seconds.
+Result: 64.75ms per image.
+Successfully benchmarked mobilenet_v3_small_distilled_from_vitb16_T2_A0.75_S94_cifar100.pt
+
+Processing: mobilenet_v3_small_distilled_from_vitb16_T3_A0.25_S55_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T052628Z] Finished benchmarking in 12.9465 seconds.
+Result: 59.00% accuracy, 64.73ms per image.
+Starting inference round 1...
+[20260521T052641Z] Finished inference round 1 in 12.9379 seconds.
+Result: 64.69ms per image.
+Starting inference round 2...
+[20260521T052654Z] Finished inference round 2 in 12.8991 seconds.
+Result: 64.50ms per image.
+Starting inference round 3...
+[20260521T052707Z] Finished inference round 3 in 12.9640 seconds.
+Result: 64.82ms per image.
+Successfully benchmarked mobilenet_v3_small_distilled_from_vitb16_T3_A0.25_S55_cifar100.pt
+
+Processing: mobilenet_v3_small_distilled_from_vitb16_T3_A0.25_S67_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T052721Z] Finished benchmarking in 13.0665 seconds.
+Result: 63.00% accuracy, 65.33ms per image.
+Starting inference round 1...
+[20260521T052734Z] Finished inference round 1 in 12.9918 seconds.
+Result: 64.96ms per image.
+Starting inference round 2...
+[20260521T052747Z] Finished inference round 2 in 12.9653 seconds.
+Result: 64.83ms per image.
+Starting inference round 3...
+[20260521T052759Z] Finished inference round 3 in 12.9228 seconds.
+Result: 64.61ms per image.
+Successfully benchmarked mobilenet_v3_small_distilled_from_vitb16_T3_A0.25_S67_cifar100.pt
+
+Processing: mobilenet_v3_small_distilled_from_vitb16_T3_A0.25_S94_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T052813Z] Finished benchmarking in 13.0364 seconds.
+Result: 58.50% accuracy, 65.18ms per image.
+Starting inference round 1...
+[20260521T052826Z] Finished inference round 1 in 13.0168 seconds.
+Result: 65.08ms per image.
+Starting inference round 2...
+[20260521T052839Z] Finished inference round 2 in 12.9448 seconds.
+Result: 64.72ms per image.
+Starting inference round 3...
+[20260521T052852Z] Finished inference round 3 in 12.9125 seconds.
+Result: 64.56ms per image.
+Successfully benchmarked mobilenet_v3_small_distilled_from_vitb16_T3_A0.25_S94_cifar100.pt
+
+Processing: mobilenet_v3_small_distilled_from_vitb16_T3_A0.5_S55_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T052906Z] Finished benchmarking in 13.0856 seconds.
+Result: 61.00% accuracy, 65.43ms per image.
+Starting inference round 1...
+[20260521T052919Z] Finished inference round 1 in 12.9271 seconds.
+Result: 64.64ms per image.
+Starting inference round 2...
+[20260521T052932Z] Finished inference round 2 in 12.9825 seconds.
+Result: 64.91ms per image.
+Starting inference round 3...
+[20260521T052945Z] Finished inference round 3 in 12.9975 seconds.
+Result: 64.99ms per image.
+Successfully benchmarked mobilenet_v3_small_distilled_from_vitb16_T3_A0.5_S55_cifar100.pt
+
+Processing: mobilenet_v3_small_distilled_from_vitb16_T3_A0.5_S67_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T052958Z] Finished benchmarking in 13.0170 seconds.
+Result: 65.00% accuracy, 65.08ms per image.
+Starting inference round 1...
+[20260521T053012Z] Finished inference round 1 in 13.0244 seconds.
+Result: 65.12ms per image.
+Starting inference round 2...
+[20260521T053024Z] Finished inference round 2 in 12.8464 seconds.
+Result: 64.23ms per image.
+Starting inference round 3...
+[20260521T053037Z] Finished inference round 3 in 12.8697 seconds.
+Result: 64.35ms per image.
+Successfully benchmarked mobilenet_v3_small_distilled_from_vitb16_T3_A0.5_S67_cifar100.pt
+
+Processing: mobilenet_v3_small_distilled_from_vitb16_T3_A0.5_S94_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T053051Z] Finished benchmarking in 12.9652 seconds.
+Result: 62.00% accuracy, 64.83ms per image.
+Starting inference round 1...
+[20260521T053104Z] Finished inference round 1 in 12.9109 seconds.
+Result: 64.55ms per image.
+Starting inference round 2...
+[20260521T053117Z] Finished inference round 2 in 13.0298 seconds.
+Result: 65.15ms per image.
+Starting inference round 3...
+[20260521T053130Z] Finished inference round 3 in 12.8935 seconds.
+Result: 64.47ms per image.
+Successfully benchmarked mobilenet_v3_small_distilled_from_vitb16_T3_A0.5_S94_cifar100.pt
+
+Processing: mobilenet_v3_small_distilled_from_vitb16_T3_A0.75_S55_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T053144Z] Finished benchmarking in 13.0328 seconds.
+Result: 62.50% accuracy, 65.16ms per image.
+Starting inference round 1...
+[20260521T053157Z] Finished inference round 1 in 12.9578 seconds.
+Result: 64.79ms per image.
+Starting inference round 2...
+[20260521T053210Z] Finished inference round 2 in 12.8706 seconds.
+Result: 64.35ms per image.
+Starting inference round 3...
+[20260521T053223Z] Finished inference round 3 in 12.9883 seconds.
+Result: 64.94ms per image.
+Successfully benchmarked mobilenet_v3_small_distilled_from_vitb16_T3_A0.75_S55_cifar100.pt
+
+Processing: mobilenet_v3_small_distilled_from_vitb16_T3_A0.75_S67_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T053236Z] Finished benchmarking in 12.9784 seconds.
+Result: 61.00% accuracy, 64.89ms per image.
+Starting inference round 1...
+[20260521T053250Z] Finished inference round 1 in 13.0418 seconds.
+Result: 65.21ms per image.
+Starting inference round 2...
+[20260521T053302Z] Finished inference round 2 in 12.9938 seconds.
+Result: 64.97ms per image.
+Starting inference round 3...
+[20260521T053316Z] Finished inference round 3 in 13.0441 seconds.
+Result: 65.22ms per image.
+Successfully benchmarked mobilenet_v3_small_distilled_from_vitb16_T3_A0.75_S67_cifar100.pt
+
+Processing: mobilenet_v3_small_distilled_from_vitb16_T3_A0.75_S94_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T053329Z] Finished benchmarking in 13.0082 seconds.
+Result: 57.00% accuracy, 65.04ms per image.
+Starting inference round 1...
+[20260521T053342Z] Finished inference round 1 in 12.9237 seconds.
+Result: 64.62ms per image.
+Starting inference round 2...
+[20260521T053355Z] Finished inference round 2 in 13.0184 seconds.
+Result: 65.09ms per image.
+Starting inference round 3...
+[20260521T053408Z] Finished inference round 3 in 12.8637 seconds.
+Result: 64.32ms per image.
+Successfully benchmarked mobilenet_v3_small_distilled_from_vitb16_T3_A0.75_S94_cifar100.pt
+
+Processing: resnet18_distilled_from_resnet101_T2_A0.25_S55_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T053540Z] Finished benchmarking in 90.3235 seconds.
+Result: 64.50% accuracy, 451.62ms per image.
+Starting inference round 1...
+[20260521T053711Z] Finished inference round 1 in 90.3650 seconds.
+Result: 451.82ms per image.
+Starting inference round 2...
+[20260521T053841Z] Finished inference round 2 in 90.2670 seconds.
+Result: 451.34ms per image.
+Starting inference round 3...
+[20260521T054011Z] Finished inference round 3 in 90.2208 seconds.
+Result: 451.10ms per image.
+Successfully benchmarked resnet18_distilled_from_resnet101_T2_A0.25_S55_cifar100.pt
+
+Processing: resnet18_distilled_from_resnet101_T2_A0.25_S67_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T054144Z] Finished benchmarking in 91.6563 seconds.
+Result: 65.50% accuracy, 458.28ms per image.
+Starting inference round 1...
+[20260521T054315Z] Finished inference round 1 in 90.7706 seconds.
+Result: 453.85ms per image.
+Starting inference round 2...
+[20260521T054446Z] Finished inference round 2 in 91.0846 seconds.
+Result: 455.42ms per image.
+Starting inference round 3...
+[20260521T054617Z] Finished inference round 3 in 90.5326 seconds.
+Result: 452.66ms per image.
+Successfully benchmarked resnet18_distilled_from_resnet101_T2_A0.25_S67_cifar100.pt
+
+Processing: resnet18_distilled_from_resnet101_T2_A0.25_S94_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T054750Z] Finished benchmarking in 91.2138 seconds.
+Result: 62.00% accuracy, 456.07ms per image.
+Starting inference round 1...
+[20260521T054922Z] Finished inference round 1 in 91.9850 seconds.
+Result: 459.93ms per image.
+Starting inference round 2...
+[20260521T055054Z] Finished inference round 2 in 91.9409 seconds.
+Result: 459.70ms per image.
+Starting inference round 3...
+[20260521T055225Z] Finished inference round 3 in 91.3828 seconds.
+Result: 456.91ms per image.
+Successfully benchmarked resnet18_distilled_from_resnet101_T2_A0.25_S94_cifar100.pt
+
+Processing: resnet18_distilled_from_resnet101_T2_A0.5_S55_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T055359Z] Finished benchmarking in 91.3662 seconds.
+Result: 66.00% accuracy, 456.83ms per image.
+Starting inference round 1...
+[20260521T055530Z] Finished inference round 1 in 90.3917 seconds.
+Result: 451.96ms per image.
+Starting inference round 2...
+[20260521T055700Z] Finished inference round 2 in 90.6500 seconds.
+Result: 453.25ms per image.
+Starting inference round 3...
+[20260521T055831Z] Finished inference round 3 in 90.5998 seconds.
+Result: 453.00ms per image.
+Successfully benchmarked resnet18_distilled_from_resnet101_T2_A0.5_S55_cifar100.pt
+
+Processing: resnet18_distilled_from_resnet101_T2_A0.5_S67_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T060003Z] Finished benchmarking in 90.2954 seconds.
+Result: 67.50% accuracy, 451.48ms per image.
+Starting inference round 1...
+[20260521T060134Z] Finished inference round 1 in 90.4875 seconds.
+Result: 452.44ms per image.
+Starting inference round 2...
+[20260521T060304Z] Finished inference round 2 in 90.3993 seconds.
+Result: 452.00ms per image.
+Starting inference round 3...
+[20260521T060434Z] Finished inference round 3 in 90.2409 seconds.
+Result: 451.20ms per image.
+Successfully benchmarked resnet18_distilled_from_resnet101_T2_A0.5_S67_cifar100.pt
+
+Processing: resnet18_distilled_from_resnet101_T2_A0.5_S94_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T060609Z] Finished benchmarking in 91.5306 seconds.
+Result: 67.50% accuracy, 457.65ms per image.
+Starting inference round 1...
+[20260521T060741Z] Finished inference round 1 in 91.9584 seconds.
+Result: 459.79ms per image.
+Starting inference round 2...
+[20260521T060913Z] Finished inference round 2 in 91.9138 seconds.
+Result: 459.57ms per image.
+Starting inference round 3...
+[20260521T061045Z] Finished inference round 3 in 92.0943 seconds.
+Result: 460.47ms per image.
+Successfully benchmarked resnet18_distilled_from_resnet101_T2_A0.5_S94_cifar100.pt
+
+Processing: resnet18_distilled_from_resnet101_T2_A0.75_S55_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T061217Z] Finished benchmarking in 90.3054 seconds.
+Result: 63.50% accuracy, 451.53ms per image.
+Starting inference round 1...
+[20260521T061348Z] Finished inference round 1 in 90.7202 seconds.
+Result: 453.60ms per image.
+Starting inference round 2...
+[20260521T061518Z] Finished inference round 2 in 90.0156 seconds.
+Result: 450.08ms per image.
+Starting inference round 3...
+[20260521T061647Z] Finished inference round 3 in 89.6373 seconds.
+Result: 448.19ms per image.
+Successfully benchmarked resnet18_distilled_from_resnet101_T2_A0.75_S55_cifar100.pt
+
+Processing: resnet18_distilled_from_resnet101_T2_A0.75_S67_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T061822Z] Finished benchmarking in 92.4601 seconds.
+Result: 68.50% accuracy, 462.30ms per image.
+Starting inference round 1...
+[20260521T061954Z] Finished inference round 1 in 91.4386 seconds.
+Result: 457.19ms per image.
+Starting inference round 2...
+[20260521T062126Z] Finished inference round 2 in 91.7927 seconds.
+Result: 458.96ms per image.
+Starting inference round 3...
+[20260521T062257Z] Finished inference round 3 in 91.1374 seconds.
+Result: 455.69ms per image.
+Successfully benchmarked resnet18_distilled_from_resnet101_T2_A0.75_S67_cifar100.pt
+
+Processing: resnet18_distilled_from_resnet101_T2_A0.75_S94_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T062429Z] Finished benchmarking in 90.5713 seconds.
+Result: 66.00% accuracy, 452.86ms per image.
+Starting inference round 1...
+[20260521T062600Z] Finished inference round 1 in 90.7902 seconds.
+Result: 453.95ms per image.
+Starting inference round 2...
+[20260521T062731Z] Finished inference round 2 in 90.4326 seconds.
+Result: 452.16ms per image.
+Starting inference round 3...
+[20260521T062902Z] Finished inference round 3 in 90.9453 seconds.
+Result: 454.73ms per image.
+Successfully benchmarked resnet18_distilled_from_resnet101_T2_A0.75_S94_cifar100.pt
+
+Processing: resnet18_distilled_from_resnet101_T3_A0.25_S55_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T063035Z] Finished benchmarking in 91.8716 seconds.
+Result: 69.00% accuracy, 459.36ms per image.
+Starting inference round 1...
+[20260521T063228Z] Finished inference round 1 in 112.2351 seconds.
+Result: 561.18ms per image.
+Starting inference round 2...
+[20260521T063426Z] Finished inference round 2 in 118.1358 seconds.
+Result: 590.68ms per image.
+Starting inference round 3...
+[20260521T063629Z] Finished inference round 3 in 123.4203 seconds.
+Result: 617.10ms per image.
+Successfully benchmarked resnet18_distilled_from_resnet101_T3_A0.25_S55_cifar100.pt
+
+Processing: resnet18_distilled_from_resnet101_T3_A0.25_S67_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T063829Z] Finished benchmarking in 117.0611 seconds.
+Result: 70.00% accuracy, 585.31ms per image.
+Starting inference round 1...
+[20260521T064026Z] Finished inference round 1 in 117.4417 seconds.
+Result: 587.21ms per image.
+Starting inference round 2...
+[20260521T064208Z] Finished inference round 2 in 101.5422 seconds.
+Result: 507.71ms per image.
+Starting inference round 3...
+[20260521T064337Z] Finished inference round 3 in 89.5727 seconds.
+Result: 447.86ms per image.
+Successfully benchmarked resnet18_distilled_from_resnet101_T3_A0.25_S67_cifar100.pt
+
+Processing: resnet18_distilled_from_resnet101_T3_A0.25_S94_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T064518Z] Finished benchmarking in 97.4853 seconds.
+Result: 67.00% accuracy, 487.43ms per image.
+Starting inference round 1...
+[20260521T064650Z] Finished inference round 1 in 92.5383 seconds.
+Result: 462.69ms per image.
+Starting inference round 2...
+[20260521T064822Z] Finished inference round 2 in 92.3756 seconds.
+Result: 461.88ms per image.
+Starting inference round 3...
+[20260521T064955Z] Finished inference round 3 in 92.2866 seconds.
+Result: 461.43ms per image.
+Successfully benchmarked resnet18_distilled_from_resnet101_T3_A0.25_S94_cifar100.pt
+
+Processing: resnet18_distilled_from_resnet101_T3_A0.5_S55_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T065126Z] Finished benchmarking in 89.4820 seconds.
+Result: 65.50% accuracy, 447.41ms per image.
+Starting inference round 1...
+[20260521T065256Z] Finished inference round 1 in 89.5162 seconds.
+Result: 447.58ms per image.
+Starting inference round 2...
+[20260521T065424Z] Finished inference round 2 in 88.7224 seconds.
+Result: 443.61ms per image.
+Starting inference round 3...
+[20260521T065554Z] Finished inference round 3 in 89.5372 seconds.
+Result: 447.69ms per image.
+Successfully benchmarked resnet18_distilled_from_resnet101_T3_A0.5_S55_cifar100.pt
+
+Processing: resnet18_distilled_from_resnet101_T3_A0.5_S67_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T065728Z] Finished benchmarking in 91.2658 seconds.
+Result: 66.00% accuracy, 456.33ms per image.
+Starting inference round 1...
+[20260521T065859Z] Finished inference round 1 in 91.6468 seconds.
+Result: 458.23ms per image.
+Starting inference round 2...
+[20260521T070030Z] Finished inference round 2 in 90.9525 seconds.
+Result: 454.76ms per image.
+Starting inference round 3...
+[20260521T070201Z] Finished inference round 3 in 90.7378 seconds.
+Result: 453.69ms per image.
+Successfully benchmarked resnet18_distilled_from_resnet101_T3_A0.5_S67_cifar100.pt
+
+Processing: resnet18_distilled_from_resnet101_T3_A0.5_S94_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T070333Z] Finished benchmarking in 90.1557 seconds.
+Result: 70.00% accuracy, 450.78ms per image.
+Starting inference round 1...
+[20260521T070503Z] Finished inference round 1 in 90.2524 seconds.
+Result: 451.26ms per image.
+Starting inference round 2...
+[20260521T070633Z] Finished inference round 2 in 89.8066 seconds.
+Result: 449.03ms per image.
+Starting inference round 3...
+[20260521T070803Z] Finished inference round 3 in 89.9626 seconds.
+Result: 449.81ms per image.
+Successfully benchmarked resnet18_distilled_from_resnet101_T3_A0.5_S94_cifar100.pt
+
+Processing: resnet18_distilled_from_resnet101_T3_A0.75_S55_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T070936Z] Finished benchmarking in 90.5587 seconds.
+Result: 67.50% accuracy, 452.79ms per image.
+Starting inference round 1...
+[20260521T071107Z] Finished inference round 1 in 90.7558 seconds.
+Result: 453.78ms per image.
+Starting inference round 2...
+[20260521T071238Z] Finished inference round 2 in 90.5016 seconds.
+Result: 452.51ms per image.
+Starting inference round 3...
+[20260521T071409Z] Finished inference round 3 in 90.8524 seconds.
+Result: 454.26ms per image.
+Successfully benchmarked resnet18_distilled_from_resnet101_T3_A0.75_S55_cifar100.pt
+
+Processing: resnet18_distilled_from_resnet101_T3_A0.75_S67_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T071541Z] Finished benchmarking in 90.3307 seconds.
+Result: 69.50% accuracy, 451.65ms per image.
+Starting inference round 1...
+[20260521T071711Z] Finished inference round 1 in 89.7200 seconds.
+Result: 448.60ms per image.
+Starting inference round 2...
+[20260521T071841Z] Finished inference round 2 in 89.8366 seconds.
+Result: 449.18ms per image.
+Starting inference round 3...
+[20260521T072011Z] Finished inference round 3 in 89.6135 seconds.
+Result: 448.07ms per image.
+Successfully benchmarked resnet18_distilled_from_resnet101_T3_A0.75_S67_cifar100.pt
+
+Processing: resnet18_distilled_from_resnet101_T3_A0.75_S94_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T072143Z] Finished benchmarking in 90.4609 seconds.
+Result: 67.50% accuracy, 452.30ms per image.
+Starting inference round 1...
+[20260521T072314Z] Finished inference round 1 in 91.1674 seconds.
+Result: 455.84ms per image.
+Starting inference round 2...
+[20260521T072446Z] Finished inference round 2 in 91.3729 seconds.
+Result: 456.86ms per image.
+Starting inference round 3...
+[20260521T072617Z] Finished inference round 3 in 90.7713 seconds.
+Result: 453.86ms per image.
+Successfully benchmarked resnet18_distilled_from_resnet101_T3_A0.75_S94_cifar100.pt
+
+Processing: resnet18_distilled_from_vitb16_T2_A0.25_S55_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T072749Z] Finished benchmarking in 90.4248 seconds.
+Result: 62.00% accuracy, 452.12ms per image.
+Starting inference round 1...
+[20260521T072919Z] Finished inference round 1 in 90.0350 seconds.
+Result: 450.18ms per image.
+Starting inference round 2...
+[20260521T073049Z] Finished inference round 2 in 90.0093 seconds.
+Result: 450.05ms per image.
+Starting inference round 3...
+[20260521T073219Z] Finished inference round 3 in 90.0389 seconds.
+Result: 450.19ms per image.
+Successfully benchmarked resnet18_distilled_from_vitb16_T2_A0.25_S55_cifar100.pt
+
+Processing: resnet18_distilled_from_vitb16_T2_A0.25_S67_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T073353Z] Finished benchmarking in 91.7282 seconds.
+Result: 65.00% accuracy, 458.64ms per image.
+Starting inference round 1...
+[20260521T073526Z] Finished inference round 1 in 92.1519 seconds.
+Result: 460.76ms per image.
+Starting inference round 2...
+[20260521T073657Z] Finished inference round 2 in 91.7467 seconds.
+Result: 458.73ms per image.
+Starting inference round 3...
+[20260521T073830Z] Finished inference round 3 in 92.2120 seconds.
+Result: 461.06ms per image.
+Successfully benchmarked resnet18_distilled_from_vitb16_T2_A0.25_S67_cifar100.pt
+
+Processing: resnet18_distilled_from_vitb16_T2_A0.25_S94_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T074002Z] Finished benchmarking in 90.1360 seconds.
+Result: 67.50% accuracy, 450.68ms per image.
+Starting inference round 1...
+[20260521T074133Z] Finished inference round 1 in 90.5507 seconds.
+Result: 452.75ms per image.
+Starting inference round 2...
+[20260521T074303Z] Finished inference round 2 in 90.2289 seconds.
+Result: 451.14ms per image.
+Starting inference round 3...
+[20260521T074433Z] Finished inference round 3 in 90.5237 seconds.
+Result: 452.62ms per image.
+Successfully benchmarked resnet18_distilled_from_vitb16_T2_A0.25_S94_cifar100.pt
+
+Processing: resnet18_distilled_from_vitb16_T2_A0.5_S55_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T074606Z] Finished benchmarking in 90.3639 seconds.
+Result: 69.00% accuracy, 451.82ms per image.
+Starting inference round 1...
+[20260521T074737Z] Finished inference round 1 in 90.6026 seconds.
+Result: 453.01ms per image.
+Starting inference round 2...
+[20260521T074907Z] Finished inference round 2 in 90.2039 seconds.
+Result: 451.02ms per image.
+Starting inference round 3...
+[20260521T075038Z] Finished inference round 3 in 90.3862 seconds.
+Result: 451.93ms per image.
+Successfully benchmarked resnet18_distilled_from_vitb16_T2_A0.5_S55_cifar100.pt
+
+Processing: resnet18_distilled_from_vitb16_T2_A0.5_S67_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T075210Z] Finished benchmarking in 89.9555 seconds.
+Result: 68.00% accuracy, 449.78ms per image.
+Starting inference round 1...
+[20260521T075341Z] Finished inference round 1 in 91.1855 seconds.
+Result: 455.93ms per image.
+Starting inference round 2...
+[20260521T075511Z] Finished inference round 2 in 89.9349 seconds.
+Result: 449.67ms per image.
+Starting inference round 3...
+[20260521T075643Z] Finished inference round 3 in 91.1315 seconds.
+Result: 455.66ms per image.
+Successfully benchmarked resnet18_distilled_from_vitb16_T2_A0.5_S67_cifar100.pt
+
+Processing: resnet18_distilled_from_vitb16_T2_A0.5_S94_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T075817Z] Finished benchmarking in 91.9273 seconds.
+Result: 68.00% accuracy, 459.64ms per image.
+Starting inference round 1...
+[20260521T075949Z] Finished inference round 1 in 91.4617 seconds.
+Result: 457.31ms per image.
+Starting inference round 2...
+[20260521T080120Z] Finished inference round 2 in 91.8652 seconds.
+Result: 459.33ms per image.
+Starting inference round 3...
+[20260521T080253Z] Finished inference round 3 in 92.6686 seconds.
+Result: 463.34ms per image.
+Successfully benchmarked resnet18_distilled_from_vitb16_T2_A0.5_S94_cifar100.pt
+
+Processing: resnet18_distilled_from_vitb16_T2_A0.75_S55_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T080427Z] Finished benchmarking in 90.6534 seconds.
+Result: 68.00% accuracy, 453.27ms per image.
+Starting inference round 1...
+[20260521T080557Z] Finished inference round 1 in 90.2418 seconds.
+Result: 451.21ms per image.
+Starting inference round 2...
+[20260521T080727Z] Finished inference round 2 in 90.1985 seconds.
+Result: 450.99ms per image.
+Starting inference round 3...
+[20260521T080858Z] Finished inference round 3 in 91.0005 seconds.
+Result: 455.00ms per image.
+Successfully benchmarked resnet18_distilled_from_vitb16_T2_A0.75_S55_cifar100.pt
+
+Processing: resnet18_distilled_from_vitb16_T2_A0.75_S67_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T081031Z] Finished benchmarking in 91.6634 seconds.
+Result: 69.50% accuracy, 458.32ms per image.
+Starting inference round 1...
+[20260521T081203Z] Finished inference round 1 in 91.3410 seconds.
+Result: 456.70ms per image.
+Starting inference round 2...
+[20260521T081334Z] Finished inference round 2 in 90.8696 seconds.
+Result: 454.35ms per image.
+Starting inference round 3...
+[20260521T081505Z] Finished inference round 3 in 91.7020 seconds.
+Result: 458.51ms per image.
+Successfully benchmarked resnet18_distilled_from_vitb16_T2_A0.75_S67_cifar100.pt
+
+Processing: resnet18_distilled_from_vitb16_T2_A0.75_S94_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T081639Z] Finished benchmarking in 90.7262 seconds.
+Result: 66.50% accuracy, 453.63ms per image.
+Starting inference round 1...
+[20260521T081810Z] Finished inference round 1 in 91.0107 seconds.
+Result: 455.05ms per image.
+Starting inference round 2...
+[20260521T081940Z] Finished inference round 2 in 90.8366 seconds.
+Result: 454.18ms per image.
+Starting inference round 3...
+[20260521T082111Z] Finished inference round 3 in 90.8740 seconds.
+Result: 454.37ms per image.
+Successfully benchmarked resnet18_distilled_from_vitb16_T2_A0.75_S94_cifar100.pt
+
+Processing: resnet18_distilled_from_vitb16_T3_A0.25_S55_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T082245Z] Finished benchmarking in 90.6521 seconds.
+Result: 64.50% accuracy, 453.26ms per image.
+Starting inference round 1...
+[20260521T082416Z] Finished inference round 1 in 91.0422 seconds.
+Result: 455.21ms per image.
+Starting inference round 2...
+[20260521T082547Z] Finished inference round 2 in 90.7283 seconds.
+Result: 453.64ms per image.
+Starting inference round 3...
+[20260521T082717Z] Finished inference round 3 in 90.8349 seconds.
+Result: 454.17ms per image.
+Successfully benchmarked resnet18_distilled_from_vitb16_T3_A0.25_S55_cifar100.pt
+
+Processing: resnet18_distilled_from_vitb16_T3_A0.25_S67_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T082851Z] Finished benchmarking in 90.7471 seconds.
+Result: 67.50% accuracy, 453.74ms per image.
+Starting inference round 1...
+[20260521T083021Z] Finished inference round 1 in 90.5245 seconds.
+Result: 452.62ms per image.
+Starting inference round 2...
+[20260521T083152Z] Finished inference round 2 in 90.4296 seconds.
+Result: 452.15ms per image.
+Starting inference round 3...
+[20260521T083322Z] Finished inference round 3 in 90.3895 seconds.
+Result: 451.95ms per image.
+Successfully benchmarked resnet18_distilled_from_vitb16_T3_A0.25_S67_cifar100.pt
+
+Processing: resnet18_distilled_from_vitb16_T3_A0.25_S94_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T083456Z] Finished benchmarking in 91.8441 seconds.
+Result: 68.50% accuracy, 459.22ms per image.
+Starting inference round 1...
+[20260521T083628Z] Finished inference round 1 in 91.5828 seconds.
+Result: 457.91ms per image.
+Starting inference round 2...
+[20260521T083758Z] Finished inference round 2 in 90.6426 seconds.
+Result: 453.21ms per image.
+Starting inference round 3...
+[20260521T083930Z] Finished inference round 3 in 91.8755 seconds.
+Result: 459.38ms per image.
+Successfully benchmarked resnet18_distilled_from_vitb16_T3_A0.25_S94_cifar100.pt
+
+Processing: resnet18_distilled_from_vitb16_T3_A0.5_S55_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T084103Z] Finished benchmarking in 90.5996 seconds.
+Result: 67.50% accuracy, 453.00ms per image.
+Starting inference round 1...
+[20260521T084234Z] Finished inference round 1 in 90.4044 seconds.
+Result: 452.02ms per image.
+Starting inference round 2...
+[20260521T084404Z] Finished inference round 2 in 90.7576 seconds.
+Result: 453.79ms per image.
+Starting inference round 3...
+[20260521T084535Z] Finished inference round 3 in 90.2099 seconds.
+Result: 451.05ms per image.
+Successfully benchmarked resnet18_distilled_from_vitb16_T3_A0.5_S55_cifar100.pt
+
+Processing: resnet18_distilled_from_vitb16_T3_A0.5_S67_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T084708Z] Finished benchmarking in 90.8001 seconds.
+Result: 68.50% accuracy, 454.00ms per image.
+Starting inference round 1...
+[20260521T084839Z] Finished inference round 1 in 90.9862 seconds.
+Result: 454.93ms per image.
+Starting inference round 2...
+[20260521T085010Z] Finished inference round 2 in 90.3801 seconds.
+Result: 451.90ms per image.
+Starting inference round 3...
+[20260521T085140Z] Finished inference round 3 in 90.7354 seconds.
+Result: 453.68ms per image.
+Successfully benchmarked resnet18_distilled_from_vitb16_T3_A0.5_S67_cifar100.pt
+
+Processing: resnet18_distilled_from_vitb16_T3_A0.5_S94_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T085312Z] Finished benchmarking in 90.0177 seconds.
+Result: 68.50% accuracy, 450.09ms per image.
+Starting inference round 1...
+[20260521T085442Z] Finished inference round 1 in 89.7011 seconds.
+Result: 448.51ms per image.
+Starting inference round 2...
+[20260521T085612Z] Finished inference round 2 in 90.0112 seconds.
+Result: 450.06ms per image.
+Starting inference round 3...
+[20260521T085741Z] Finished inference round 3 in 89.3792 seconds.
+Result: 446.90ms per image.
+Successfully benchmarked resnet18_distilled_from_vitb16_T3_A0.5_S94_cifar100.pt
+
+Processing: resnet18_distilled_from_vitb16_T3_A0.75_S55_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T085916Z] Finished benchmarking in 91.5422 seconds.
+Result: 71.50% accuracy, 457.71ms per image.
+Starting inference round 1...
+[20260521T090047Z] Finished inference round 1 in 90.8729 seconds.
+Result: 454.36ms per image.
+Starting inference round 2...
+[20260521T090218Z] Finished inference round 2 in 91.6269 seconds.
+Result: 458.13ms per image.
+Starting inference round 3...
+[20260521T090350Z] Finished inference round 3 in 92.0183 seconds.
+Result: 460.09ms per image.
+Successfully benchmarked resnet18_distilled_from_vitb16_T3_A0.75_S55_cifar100.pt
+
+Processing: resnet18_distilled_from_vitb16_T3_A0.75_S67_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T090525Z] Finished benchmarking in 92.4755 seconds.
+Result: 68.50% accuracy, 462.38ms per image.
+Starting inference round 1...
+[20260521T090656Z] Finished inference round 1 in 91.4904 seconds.
+Result: 457.45ms per image.
+Starting inference round 2...
+[20260521T090829Z] Finished inference round 2 in 92.6318 seconds.
+Result: 463.16ms per image.
+Starting inference round 3...
+[20260521T090959Z] Finished inference round 3 in 89.9675 seconds.
+Result: 449.84ms per image.
+Successfully benchmarked resnet18_distilled_from_vitb16_T3_A0.75_S67_cifar100.pt
+
+Processing: resnet18_distilled_from_vitb16_T3_A0.75_S94_cifar100.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260521T091132Z] Finished benchmarking in 91.1154 seconds.
+Result: 67.00% accuracy, 455.58ms per image.
+Starting inference round 1...
+[20260521T091304Z] Finished inference round 1 in 92.1100 seconds.
+Result: 460.55ms per image.
+Starting inference round 2...
+[20260521T091436Z] Finished inference round 2 in 91.9459 seconds.
+Result: 459.73ms per image.
+Starting inference round 3...
+[20260521T091610Z] Finished inference round 3 in 93.8443 seconds.
+Result: 469.22ms per image.
+Successfully benchmarked resnet18_distilled_from_vitb16_T3_A0.75_S94_cifar100.pt
+All model benchmarks completed.
