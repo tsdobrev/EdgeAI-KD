@@ -1,4 +1,4 @@
 ## Info
 The distilled models have been deployed on Raspberry Pi 4 and have been evaluated on a subset of 200 images (equal number of images per each class/label) from the test dataset. Each model has been run 4 times where the first time the model is benchmarked for accuracy, precision, recall, F1-score and top-3 accuracy. The following three runs test metrics are not computed since we want to measure only latency and power consumption of models' inference. 
 ## Edge device
-Raspberry PI 4, Ubuntu 24.04.2, arm64, 4 x Cortex-A72 1.8GHz with [python environment](./experiments/edge_requirements.txt)
+Raspberry PI 4, Ubuntu 24.04.2, arm64, 4 x Cortex-A72 1.8GHz, 8GB RAM with [python environment](./experiments/edge_requirements.txt)
