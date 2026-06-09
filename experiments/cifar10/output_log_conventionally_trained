@@ -1,0 +1,255 @@
+nohup: ignoring input
+Seed set to: 86
+Pre-processing 200 images (20 per class)...
+Performing warm-up run to mitigate initial overhead...
+Model weights loaded successfully.
+Starting warmup run 1...
+[Finished warmup run 1 in 12.7695 seconds.]
+Starting warmup run 2...
+[Finished warmup run 2 in 12.5615 seconds.]
+Starting warmup run 3...
+[Finished warmup run 3 in 12.5295 seconds.]
+Warm-up completed. Starting benchmarks...
+
+Found 15 models in /home/andrek/todor/rbp/models/cifar10/run/.
+
+Processing: efficientnet_b0_trained_from_scratch_S55_cifar10.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260528T112859Z] Finished benchmarking in 96.1867 seconds.
+Result: 88.50% accuracy, 480.93ms per image.
+Starting inference round 1...
+[20260528T113033Z] Finished inference round 1 in 94.4269 seconds.
+Result: 472.13ms per image.
+Starting inference round 2...
+[20260528T113210Z] Finished inference round 2 in 96.2556 seconds.
+Result: 481.28ms per image.
+Starting inference round 3...
+[20260528T113345Z] Finished inference round 3 in 95.3564 seconds.
+Result: 476.78ms per image.
+Successfully benchmarked efficientnet_b0_trained_from_scratch_S55_cifar10.pt
+
+Processing: efficientnet_b0_trained_from_scratch_S67_cifar10.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260528T113521Z] Finished benchmarking in 94.0634 seconds.
+Result: 89.50% accuracy, 470.32ms per image.
+Starting inference round 1...
+[20260528T113657Z] Finished inference round 1 in 96.8456 seconds.
+Result: 484.23ms per image.
+Starting inference round 2...
+[20260528T113832Z] Finished inference round 2 in 94.2572 seconds.
+Result: 471.29ms per image.
+Starting inference round 3...
+[20260528T114007Z] Finished inference round 3 in 95.3478 seconds.
+Result: 476.74ms per image.
+Successfully benchmarked efficientnet_b0_trained_from_scratch_S67_cifar10.pt
+
+Processing: efficientnet_b0_trained_from_scratch_S94_cifar10.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260528T114144Z] Finished benchmarking in 95.2025 seconds.
+Result: 85.50% accuracy, 476.01ms per image.
+Starting inference round 1...
+[20260528T114318Z] Finished inference round 1 in 93.9965 seconds.
+Result: 469.98ms per image.
+Starting inference round 2...
+[20260528T114451Z] Finished inference round 2 in 92.8845 seconds.
+Result: 464.42ms per image.
+Starting inference round 3...
+[20260528T114624Z] Finished inference round 3 in 93.4952 seconds.
+Result: 467.48ms per image.
+Successfully benchmarked efficientnet_b0_trained_from_scratch_S94_cifar10.pt
+
+Processing: efficientnet_b3_trained_from_scratch_S55_cifar10.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260528T114941Z] Finished benchmarking in 194.5005 seconds.
+Result: 87.00% accuracy, 972.50ms per image.
+Starting inference round 1...
+[20260528T115300Z] Finished inference round 1 in 199.4271 seconds.
+Result: 997.14ms per image.
+Starting inference round 2...
+[20260528T115615Z] Finished inference round 2 in 195.3142 seconds.
+Result: 976.57ms per image.
+Starting inference round 3...
+[20260528T115932Z] Finished inference round 3 in 196.4076 seconds.
+Result: 982.04ms per image.
+Successfully benchmarked efficientnet_b3_trained_from_scratch_S55_cifar10.pt
+
+Processing: efficientnet_b3_trained_from_scratch_S67_cifar10.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260528T120252Z] Finished benchmarking in 198.4659 seconds.
+Result: 86.50% accuracy, 992.33ms per image.
+Starting inference round 1...
+[20260528T120608Z] Finished inference round 1 in 195.5541 seconds.
+Result: 977.77ms per image.
+Starting inference round 2...
+[20260528T120922Z] Finished inference round 2 in 193.6546 seconds.
+Result: 968.27ms per image.
+Starting inference round 3...
+[20260528T121238Z] Finished inference round 3 in 196.3631 seconds.
+Result: 981.82ms per image.
+Successfully benchmarked efficientnet_b3_trained_from_scratch_S67_cifar10.pt
+
+Processing: efficientnet_b3_trained_from_scratch_S94_cifar10.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260528T121555Z] Finished benchmarking in 193.8098 seconds.
+Result: 85.50% accuracy, 969.05ms per image.
+Starting inference round 1...
+[20260528T121909Z] Finished inference round 1 in 193.7713 seconds.
+Result: 968.86ms per image.
+Starting inference round 2...
+[20260528T122228Z] Finished inference round 2 in 199.3591 seconds.
+Result: 996.80ms per image.
+Starting inference round 3...
+[20260528T122546Z] Finished inference round 3 in 198.1497 seconds.
+Result: 990.75ms per image.
+Successfully benchmarked efficientnet_b3_trained_from_scratch_S94_cifar10.pt
+
+Processing: mobilenet_v3_large_trained_from_scratch_S55_cifar10.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260528T122635Z] Finished benchmarking in 47.5674 seconds.
+Result: 85.00% accuracy, 237.84ms per image.
+Starting inference round 1...
+[20260528T122723Z] Finished inference round 1 in 47.4110 seconds.
+Result: 237.06ms per image.
+Starting inference round 2...
+[20260528T122811Z] Finished inference round 2 in 48.3938 seconds.
+Result: 241.97ms per image.
+Starting inference round 3...
+[20260528T122858Z] Finished inference round 3 in 46.9211 seconds.
+Result: 234.61ms per image.
+Successfully benchmarked mobilenet_v3_large_trained_from_scratch_S55_cifar10.pt
+
+Processing: mobilenet_v3_large_trained_from_scratch_S67_cifar10.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260528T122948Z] Finished benchmarking in 48.1176 seconds.
+Result: 80.50% accuracy, 240.59ms per image.
+Starting inference round 1...
+[20260528T123037Z] Finished inference round 1 in 48.8910 seconds.
+Result: 244.46ms per image.
+Starting inference round 2...
+[20260528T123125Z] Finished inference round 2 in 48.7577 seconds.
+Result: 243.79ms per image.
+Starting inference round 3...
+[20260528T123214Z] Finished inference round 3 in 48.6835 seconds.
+Result: 243.42ms per image.
+Successfully benchmarked mobilenet_v3_large_trained_from_scratch_S67_cifar10.pt
+
+Processing: mobilenet_v3_large_trained_from_scratch_S94_cifar10.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260528T123303Z] Finished benchmarking in 47.8052 seconds.
+Result: 85.50% accuracy, 239.03ms per image.
+Starting inference round 1...
+[20260528T123352Z] Finished inference round 1 in 48.6552 seconds.
+Result: 243.28ms per image.
+Starting inference round 2...
+[20260528T123440Z] Finished inference round 2 in 47.5984 seconds.
+Result: 237.99ms per image.
+Starting inference round 3...
+[20260528T123529Z] Finished inference round 3 in 48.8122 seconds.
+Result: 244.06ms per image.
+Successfully benchmarked mobilenet_v3_large_trained_from_scratch_S94_cifar10.pt
+
+Processing: mobilenet_v3_small_trained_from_scratch_S55_cifar10.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260528T123543Z] Finished benchmarking in 13.4370 seconds.
+Result: 85.50% accuracy, 67.18ms per image.
+Starting inference round 1...
+[20260528T123557Z] Finished inference round 1 in 13.7335 seconds.
+Result: 68.67ms per image.
+Starting inference round 2...
+[20260528T123610Z] Finished inference round 2 in 13.6576 seconds.
+Result: 68.29ms per image.
+Starting inference round 3...
+[20260528T123624Z] Finished inference round 3 in 13.5895 seconds.
+Result: 67.95ms per image.
+Successfully benchmarked mobilenet_v3_small_trained_from_scratch_S55_cifar10.pt
+
+Processing: mobilenet_v3_small_trained_from_scratch_S67_cifar10.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260528T123638Z] Finished benchmarking in 13.5428 seconds.
+Result: 79.00% accuracy, 67.71ms per image.
+Starting inference round 1...
+[20260528T123651Z] Finished inference round 1 in 13.4753 seconds.
+Result: 67.38ms per image.
+Starting inference round 2...
+[20260528T123705Z] Finished inference round 2 in 13.6024 seconds.
+Result: 68.01ms per image.
+Starting inference round 3...
+[20260528T123719Z] Finished inference round 3 in 13.7058 seconds.
+Result: 68.53ms per image.
+Successfully benchmarked mobilenet_v3_small_trained_from_scratch_S67_cifar10.pt
+
+Processing: mobilenet_v3_small_trained_from_scratch_S94_cifar10.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260528T123733Z] Finished benchmarking in 13.5636 seconds.
+Result: 85.00% accuracy, 67.82ms per image.
+Starting inference round 1...
+[20260528T123747Z] Finished inference round 1 in 13.6917 seconds.
+Result: 68.46ms per image.
+Starting inference round 2...
+[20260528T123800Z] Finished inference round 2 in 13.4299 seconds.
+Result: 67.15ms per image.
+Starting inference round 3...
+[20260528T123814Z] Finished inference round 3 in 13.5994 seconds.
+Result: 68.00ms per image.
+Successfully benchmarked mobilenet_v3_small_trained_from_scratch_S94_cifar10.pt
+
+Processing: resnet18_trained_from_scratch_S55_cifar10.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260528T123947Z] Finished benchmarking in 91.2279 seconds.
+Result: 83.50% accuracy, 456.14ms per image.
+Starting inference round 1...
+[20260528T124135Z] Finished inference round 1 in 108.2308 seconds.
+Result: 541.15ms per image.
+Starting inference round 2...
+[20260528T124327Z] Finished inference round 2 in 111.9143 seconds.
+Result: 559.57ms per image.
+Starting inference round 3...
+[20260528T124459Z] Finished inference round 3 in 92.3845 seconds.
+Result: 461.92ms per image.
+Successfully benchmarked resnet18_trained_from_scratch_S55_cifar10.pt
+
+Processing: resnet18_trained_from_scratch_S67_cifar10.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260528T124633Z] Finished benchmarking in 92.2009 seconds.
+Result: 85.00% accuracy, 461.00ms per image.
+Starting inference round 1...
+[20260528T124805Z] Finished inference round 1 in 92.1097 seconds.
+Result: 460.55ms per image.
+Starting inference round 2...
+[20260528T124937Z] Finished inference round 2 in 91.9690 seconds.
+Result: 459.84ms per image.
+Starting inference round 3...
+[20260528T125111Z] Finished inference round 3 in 93.3250 seconds.
+Result: 466.63ms per image.
+Successfully benchmarked resnet18_trained_from_scratch_S67_cifar10.pt
+
+Processing: resnet18_trained_from_scratch_S94_cifar10.pt
+Model weights loaded successfully.
+Starting benchmarking accuracy...
+[20260528T125245Z] Finished benchmarking in 91.7559 seconds.
+Result: 84.00% accuracy, 458.78ms per image.
+Starting inference round 1...
+[20260528T125416Z] Finished inference round 1 in 91.5652 seconds.
+Result: 457.83ms per image.
+Starting inference round 2...
+[20260528T125548Z] Finished inference round 2 in 91.6327 seconds.
+Result: 458.16ms per image.
+Starting inference round 3...
+[20260528T125719Z] Finished inference round 3 in 91.1882 seconds.
+Result: 455.94ms per image.
+Successfully benchmarked resnet18_trained_from_scratch_S94_cifar10.pt
+All model benchmarks completed.
